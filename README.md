@@ -21,18 +21,17 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-11-28](digests/2026/2026-11-28.md)** — 9 elementos/items
+**Última edición · Latest issue: [2026-11-29](digests/2026/2026-11-29.md)** — 7 elementos/items
 
 **🚀 Espacio · Space**
-- [APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph](https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/) — *NASA · News Releases*
-- [Artemis III Astronaut Andre Douglas Visits VAB](https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/) — *NASA · News Releases*
+- [APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud](https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/) — *NASA · News Releases*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models](https://arxiv.org/abs/2611.34813) — *Hugging Face Daily Papers*
-- [StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation](https://arxiv.org/abs/2611.34290) — *Hugging Face Daily Papers*
-- [DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents](https://arxiv.org/abs/2611.34852) — *Hugging Face Daily Papers*
+- [Letting Models Manage Their Own Context: Where We Stand](https://arxiv.org/abs/2611.34147) — *Hugging Face Daily Papers*
+- [WorldBridge: Bridging Scattered Views for Coherent 3D World Generation](https://arxiv.org/abs/2611.34079) — *Hugging Face Daily Papers*
+- [Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation](https://arxiv.org/abs/2611.32238) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-11-28](digests/2026/2026-11-28.md) · [2026-11-27](digests/2026/2026-11-27.md) · [2026-11-26](digests/2026/2026-11-26.md) · [2026-11-25](digests/2026/2026-11-25.md) · [2026-11-24](digests/2026/2026-11-24.md) · [2026-11-23](digests/2026/2026-11-23.md) · [2026-11-22](digests/2026/2026-11-22.md) · [2026-11-21](digests/2026/2026-11-21.md) · [2026-11-20](digests/2026/2026-11-20.md) · [2026-11-19](digests/2026/2026-11-19.md)
+**Archivo reciente · Recent archive:** [2026-11-29](digests/2026/2026-11-29.md) · [2026-11-28](digests/2026/2026-11-28.md) · [2026-11-27](digests/2026/2026-11-27.md) · [2026-11-26](digests/2026/2026-11-26.md) · [2026-11-25](digests/2026/2026-11-25.md) · [2026-11-24](digests/2026/2026-11-24.md) · [2026-11-23](digests/2026/2026-11-23.md) · [2026-11-22](digests/2026/2026-11-22.md) · [2026-11-21](digests/2026/2026-11-21.md) · [2026-11-20](digests/2026/2026-11-20.md)
 
 <!-- RADAR:END -->
 

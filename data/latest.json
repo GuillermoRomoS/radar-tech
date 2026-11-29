@@ -1,104 +1,82 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "items": [
     {
-      "id": "cb9d823fc488da65",
-      "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
-      "excerpt": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
-      "date": "2026-11-28T05:05:00+00:00",
+      "id": "0acca2852ce48a76",
+      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+      "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+      "excerpt": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
+      "date": "2026-11-29T05:05:00+00:00",
       "source": "NASA · News Releases",
       "category": "espacio",
       "kind": "official",
       "extra": ""
     },
     {
-      "id": "b19d92564b49581f",
-      "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-      "link": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-      "excerpt": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage…",
-      "date": "2026-11-27T15:01:00+00:00",
-      "source": "NASA · News Releases",
-      "category": "espacio",
-      "kind": "official",
-      "extra": ""
-    },
-    {
-      "id": "86b16d1b32dcca07",
-      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-      "link": "https://arxiv.org/abs/2611.34813",
-      "excerpt": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the…",
+      "id": "5ddc80c89f837629",
+      "title": "Letting Models Manage Their Own Context: Where We Stand",
+      "link": "https://arxiv.org/abs/2611.34147",
+      "excerpt": "Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, model-driven context management, in which the model itself decides when and what to compact through a context API. We gave models control over…",
       "date": "2026-11-24T19:00:00+00:00",
       "source": "Hugging Face Daily Papers",
       "category": "ia",
       "kind": "research",
-      "extra": "▲ 61 · [HF](https://huggingface.co/papers/2611.34813)"
+      "extra": "▲ 15 · [HF](https://huggingface.co/papers/2611.34147)"
     },
     {
-      "id": "b9a6b5b3831fe4c5",
-      "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-      "link": "https://arxiv.org/abs/2611.34290",
-      "excerpt": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and repair accumulate context, while reference updates remain…",
+      "id": "afdc3f17fa532563",
+      "title": "WorldBridge: Bridging Scattered Views for Coherent 3D World Generation",
+      "link": "https://arxiv.org/abs/2611.34079",
+      "excerpt": "Generating coherent and explorable 3D worlds from scattered images with little or no visual overlap is a fundamental and long-standing challenge in computer vision, which existing geometry-aware methods fail to address. Meanwhile, existing image- and video-based methods may generate unseen regions but produce…",
       "date": "2026-11-24T19:00:00+00:00",
       "source": "Hugging Face Daily Papers",
       "category": "ia",
       "kind": "research",
-      "extra": "▲ 27 · [HF](https://huggingface.co/papers/2611.34290)"
+      "extra": "▲ 10 · [HF](https://huggingface.co/papers/2611.34079)"
     },
     {
-      "id": "38d96de02cd0e1d5",
-      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-      "link": "https://arxiv.org/abs/2611.34852",
-      "excerpt": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a report covers and how deeply it explores…",
-      "date": "2026-11-24T19:00:00+00:00",
-      "source": "Hugging Face Daily Papers",
-      "category": "ia",
-      "kind": "research",
-      "extra": "▲ 25 · [HF](https://huggingface.co/papers/2611.34852)"
-    },
-    {
-      "id": "18120ed8a3cee6dc",
-      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
-      "link": "https://arxiv.org/abs/2611.34693",
-      "excerpt": "Interactive world models must generate video continuously while responding promptly to user actions. Real-time throughput alone leaves input latency unresolved: coarse generation blocks delay action updates, and generation after input adds work to the response path. We introduce ShowNow, a fine-grained speculative…",
-      "date": "2026-11-24T19:00:00+00:00",
-      "source": "Hugging Face Daily Papers",
-      "category": "ia",
-      "kind": "research",
-      "extra": "▲ 22 · [HF](https://huggingface.co/papers/2611.34693)"
-    },
-    {
-      "id": "cd99025d7275daae",
-      "title": "Playfulness as Feedback for Agentic Game Development",
-      "link": "https://arxiv.org/abs/2611.33457",
-      "excerpt": "Coding agents can generate runnable games from natural-language descriptions. However, a runnable game does not guarantee an excellent gameplay experience for players. In our view, a playful game should provide 1) reliable core functionality, 2) appealing visual design and assets, and 3) rich gameplay that supports…",
+      "id": "a8b12218dc5362be",
+      "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
+      "link": "https://arxiv.org/abs/2611.32238",
+      "excerpt": "Agent-orchestrated robot systems combine the general reasoning capability of multimodal agents with the precise physical control of learned visuomotor policies. Yet such systems often fail at the moment of handoff: a policy is reliable only from a limited set of start states, while the agent may invoke it outside this…",
       "date": "2026-11-23T19:00:00+00:00",
       "source": "Hugging Face Daily Papers",
       "category": "ia",
       "kind": "research",
-      "extra": "▲ 22 · [HF](https://huggingface.co/papers/2611.33457)"
+      "extra": "▲ 8 · [HF](https://huggingface.co/papers/2611.32238)"
     },
     {
-      "id": "0d16ad717e3a56bd",
-      "title": "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data",
-      "link": "https://arxiv.org/abs/2611.33579",
-      "excerpt": "A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be produced efficiently at scale. We present DexEngine, a simulation pipeline that…",
-      "date": "2026-11-24T19:00:00+00:00",
+      "id": "6533ae596c9696d4",
+      "title": "Revisiting LLMs as Context Engineers",
+      "link": "https://arxiv.org/abs/2611.30494",
+      "excerpt": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context engineering (LCE) approaches automate the task by casting the LLM…",
+      "date": "2026-11-22T19:00:00+00:00",
       "source": "Hugging Face Daily Papers",
       "category": "ia",
       "kind": "research",
-      "extra": "▲ 20 · [HF](https://huggingface.co/papers/2611.33579)"
+      "extra": "▲ 7 · [HF](https://huggingface.co/papers/2611.30494)"
     },
     {
-      "id": "7c0a91ae8467e8cf",
-      "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
-      "link": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
-      "excerpt": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II. Odysseus tries again: Tell me what lies beyond the known world. The oracle offers twelve sources…",
-      "date": "2026-11-28T14:00:01+00:00",
-      "source": "IEEE Spectrum · AI",
+      "id": "2fb481c9fca185e3",
+      "title": "AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design",
+      "link": "https://arxiv.org/abs/2611.33093",
+      "excerpt": "A language-model decoder carries state between decoding steps, and in hardware a wrong state update can leave the current token correct and corrupt the output several tokens later, so a design can pass output tests and still be wrong. AIChipBench asks what LLM coding agents need to build such hardware correctly…",
+      "date": "2026-11-23T19:00:00+00:00",
+      "source": "Hugging Face Daily Papers",
       "category": "ia",
-      "kind": "news",
-      "extra": ""
+      "kind": "research",
+      "extra": "▲ 6 · [HF](https://huggingface.co/papers/2611.33093)"
+    },
+    {
+      "id": "5c13a8ad0ebf2f61",
+      "title": "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents",
+      "link": "https://arxiv.org/abs/2611.28244",
+      "excerpt": "Autoresearch agents, which autonomously design, run, and refine experiments, are accelerating scientific progress, particularly in AI research. However, existing agents rely on harnesses that combine multiple mechanisms, making it difficult to determine how individual components contribute to performance. We…",
+      "date": "2026-11-19T19:00:00+00:00",
+      "source": "Hugging Face Daily Papers",
+      "category": "ia",
+      "kind": "research",
+      "extra": "▲ 6 · [HF](https://huggingface.co/papers/2611.28244)"
     }
   ],
   "errors": []
