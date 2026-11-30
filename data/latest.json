@@ -1,83 +1,228 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
     {
-      "id": "0acca2852ce48a76",
-      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
-      "excerpt": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
-      "date": "2026-11-29T05:05:00+00:00",
+      "id": "1793a6946b3beffe",
+      "title": "Vehicle-Dynamics-Aware Motion Planning for Pothole-Hazard Mitigation",
+      "link": "https://arxiv.org/abs/2611.35065",
+      "excerpt": "Potholes, recognized as the second most frequent pre-crash event, compromise traffic safety, vehicle structural integrity, and ride comfort. Existing countermeasures, primarily active suspension control and longitudinal speed regulation, struggle to mitigate structural impacts without increasing multi-vehicle conflict…",
+      "date": "2026-11-30T05:00:00+00:00",
+      "source": "arXiv cs.RO (Robotics)",
+      "category": "robotica",
+      "kind": "research",
+      "extra": ""
+    },
+    {
+      "id": "ee7d7df8f4587999",
+      "title": "FDL: Foot-Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb Exoskeleton",
+      "link": "https://arxiv.org/abs/2611.35073",
+      "excerpt": "In lower-limb exoskeletons, human movement variability can cause a wearer-robot timing mismatch that increases ground impact at initial contact. Existing controllers modulate assistance via estimated terrain, locomotion mode, or gait phase, rarely using foot-ground distance directly in the control law. This paper…",
+      "date": "2026-11-30T05:00:00+00:00",
+      "source": "arXiv cs.RO (Robotics)",
+      "category": "robotica",
+      "kind": "research",
+      "extra": ""
+    },
+    {
+      "id": "adfd35a848fa74a3",
+      "title": "Argus: Toward Low-Drift Human Motion Tracking with Visual-Inertial Odometry Modules",
+      "link": "https://arxiv.org/abs/2611.35124",
+      "excerpt": "Out-of-lab joint estimation systems primarily rely on IMUs, posing a significant challenge for long-term motion tracking due to drift. To explore this challenge, we present Argus, an open-source wearable for prototyping visual-inertial human motion tracking algorithms. Each Argus module is composed of a Raspberry Pi…",
+      "date": "2026-11-30T05:00:00+00:00",
+      "source": "arXiv cs.RO (Robotics)",
+      "category": "robotica",
+      "kind": "research",
+      "extra": ""
+    },
+    {
+      "id": "f4f246c558b8971d",
+      "title": "What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models",
+      "link": "https://arxiv.org/abs/2611.35161",
+      "excerpt": "Vision-language-action (VLA) policies inherit their visual and spatial understanding from a pre-trained vision-language backbone, yet further pre-training with descriptive robot objectives such as embodied visual question answering yields little downstream benefit. We ask whether an evaluative objective, judging which…",
+      "date": "2026-11-30T05:00:00+00:00",
+      "source": "arXiv cs.RO (Robotics)",
+      "category": "robotica",
+      "kind": "research",
+      "extra": ""
+    },
+    {
+      "id": "7cb31070a6f87d56",
+      "title": "$S^3$: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM",
+      "link": "https://arxiv.org/abs/2611.35174",
+      "excerpt": "Monocular depth foundation models can predict metric depth from individual images, but these predictions vary in scale and do not provide the multi-view geometric consistency required for estimation of motion while building a map. We introduce $S^3$-SLAM, a training-free monocular 3D Gaussian Splatting SLAM system…",
+      "date": "2026-11-30T05:00:00+00:00",
+      "source": "arXiv cs.RO (Robotics)",
+      "category": "robotica",
+      "kind": "research",
+      "extra": ""
+    },
+    {
+      "id": "0e9e2b0801460671",
+      "title": "Combining Admissible Velocity Propagation with Atlas-RRT for Kinodynamic Motion Planning on Constraint Manifolds",
+      "link": "https://arxiv.org/abs/2611.35232",
+      "excerpt": "We present a kinodynamic motion planner for kinematically and dynamically constrained systems that combines admissible velocity propagation (AVP) with an atlas-based RRT framework for implicitly defined constraint manifolds. Our approach enforces geometric manifold consistency and dynamic feasibility at every planning…",
+      "date": "2026-11-30T05:00:00+00:00",
+      "source": "arXiv cs.RO (Robotics)",
+      "category": "robotica",
+      "kind": "research",
+      "extra": ""
+    },
+    {
+      "id": "131208538a85b82e",
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+      "excerpt": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were…",
+      "date": "2026-11-30T16:16:57+00:00",
       "source": "NASA · News Releases",
       "category": "espacio",
       "kind": "official",
       "extra": ""
     },
     {
-      "id": "5ddc80c89f837629",
-      "title": "Letting Models Manage Their Own Context: Where We Stand",
-      "link": "https://arxiv.org/abs/2611.34147",
-      "excerpt": "Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, model-driven context management, in which the model itself decides when and what to compact through a context API. We gave models control over…",
+      "id": "c1f15f451495d605",
+      "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+      "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+      "excerpt": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
+      "date": "2026-11-30T05:05:00+00:00",
+      "source": "NASA · News Releases",
+      "category": "espacio",
+      "kind": "official",
+      "extra": ""
+    },
+    {
+      "id": "ab6a375bb974a84d",
+      "title": "Alpenglow Bathes Himalayas in Gold",
+      "link": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+      "excerpt": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+      "date": "2026-11-30T05:01:00+00:00",
+      "source": "NASA · News Releases",
+      "category": "espacio",
+      "kind": "official",
+      "extra": ""
+    },
+    {
+      "id": "42d7d1f9da4b1c29",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "excerpt": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately…",
+      "date": "2026-11-29T20:17:39+00:00",
+      "source": "NASA · News Releases",
+      "category": "espacio",
+      "kind": "official",
+      "extra": ""
+    },
+    {
+      "id": "a440ad83de130172",
+      "title": "A Discussion on the Chemical Origins of Life as We Don't Know It",
+      "link": "https://arxiv.org/abs/2611.35030",
+      "excerpt": "The origin and nature of life beyond Earth remains one of the grandest open questions in science. While much research on this problem focuses on finding life as we know it - carbon-based, water-dependent, operating within a relatively narrow range of terrestrial conditions - far less attention has been paid to what…",
+      "date": "2026-11-30T05:00:00+00:00",
+      "source": "arXiv astro-ph.IM (Instrumentation)",
+      "category": "espacio",
+      "kind": "research",
+      "extra": ""
+    },
+    {
+      "id": "07c80d8432475670",
+      "title": "4MIDABLE-HR: Science motivation and overview of the 4MOST Milky Way disk and bulge high-resolution survey. Stellar physics, star-planet connection, and Galactic archaeology",
+      "link": "https://arxiv.org/abs/2611.35043",
+      "excerpt": "This paper presents the motivation, basic observing strategy, and the main planned scientific projects of the fourth 4MOST consortium survey - the Milky Way Disk and Bulge High-Resolution survey (4MIDABLE-HR). The primary goal is to explore and constrain the morphology, evolution, and chemical enrichment of the Milky…",
+      "date": "2026-11-30T05:00:00+00:00",
+      "source": "arXiv astro-ph.IM (Instrumentation)",
+      "category": "espacio",
+      "kind": "research",
+      "extra": ""
+    },
+    {
+      "id": "4eef91f5b9f986b7",
+      "title": "harv: Fast orbit sampling for binary stars, exoplanets, and compact object companions with radial velocities and Gaia epoch astrometry",
+      "link": "https://arxiv.org/abs/2611.35085",
+      "excerpt": "Population studies of stellar companions (binary stars, exoplanets, compact objects) often only use systems with well-constrained orbits. Inferring population statistics then requires modeling the detection efficiency of the orbit-fitting pipeline along with the survey selection function, usually through…",
+      "date": "2026-11-30T05:00:00+00:00",
+      "source": "arXiv astro-ph.IM (Instrumentation)",
+      "category": "espacio",
+      "kind": "research",
+      "extra": ""
+    },
+    {
+      "id": "364913a302c870c9",
+      "title": "CCAT: LED mapping of the 850 GHz instrument module for Prime-Cam on FYST",
+      "link": "https://arxiv.org/abs/2611.35296",
+      "excerpt": "The 850 GHz instrument module for Prime-Cam on the Fred Young Submillimeter Telescope (FYST) utilizes large-format arrays of superconducting microwave kinetic inductance detectors (MKIDs) to enable high-density submillimeter surveys. However, fabrication-induced variations introduce resonant frequency scatter and…",
+      "date": "2026-11-30T05:00:00+00:00",
+      "source": "arXiv astro-ph.IM (Instrumentation)",
+      "category": "espacio",
+      "kind": "research",
+      "extra": ""
+    },
+    {
+      "id": "383c2b17bfbcf537",
+      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "link": "https://arxiv.org/abs/2611.35081",
+      "excerpt": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory…",
       "date": "2026-11-24T19:00:00+00:00",
       "source": "Hugging Face Daily Papers",
       "category": "ia",
       "kind": "research",
-      "extra": "▲ 15 · [HF](https://huggingface.co/papers/2611.34147)"
+      "extra": "▲ 105 · [HF](https://huggingface.co/papers/2611.35081)"
     },
     {
-      "id": "afdc3f17fa532563",
-      "title": "WorldBridge: Bridging Scattered Views for Coherent 3D World Generation",
-      "link": "https://arxiv.org/abs/2611.34079",
-      "excerpt": "Generating coherent and explorable 3D worlds from scattered images with little or no visual overlap is a fundamental and long-standing challenge in computer vision, which existing geometry-aware methods fail to address. Meanwhile, existing image- and video-based methods may generate unseen regions but produce…",
+      "id": "5530869e6e397259",
+      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "link": "https://arxiv.org/abs/2611.36088",
+      "excerpt": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through…",
+      "date": "2026-11-25T19:00:00+00:00",
+      "source": "Hugging Face Daily Papers",
+      "category": "ia",
+      "kind": "research",
+      "extra": "▲ 57 · [HF](https://huggingface.co/papers/2611.36088)"
+    },
+    {
+      "id": "c41f582b08183c86",
+      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "link": "https://arxiv.org/abs/2611.37375",
+      "excerpt": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale…",
+      "date": "2026-11-26T19:00:00+00:00",
+      "source": "Hugging Face Daily Papers",
+      "category": "ia",
+      "kind": "research",
+      "extra": "▲ 44 · [HF](https://huggingface.co/papers/2611.37375)"
+    },
+    {
+      "id": "d8155ccb000d3ebc",
+      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+      "link": "https://arxiv.org/abs/2611.34703",
+      "excerpt": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task…",
+      "date": "2026-11-25T19:00:00+00:00",
+      "source": "Hugging Face Daily Papers",
+      "category": "ia",
+      "kind": "research",
+      "extra": "▲ 38 · [HF](https://huggingface.co/papers/2611.34703)"
+    },
+    {
+      "id": "68026ece41a4593b",
+      "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+      "link": "https://arxiv.org/abs/2611.36826",
+      "excerpt": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD…",
+      "date": "2026-11-26T19:00:00+00:00",
+      "source": "Hugging Face Daily Papers",
+      "category": "ia",
+      "kind": "research",
+      "extra": "▲ 31 · [HF](https://huggingface.co/papers/2611.36826)"
+    },
+    {
+      "id": "5a2ccbb84ee9d6e8",
+      "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+      "link": "https://arxiv.org/abs/2611.34043",
+      "excerpt": "A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement loop, {I}mitation, and {S}elective {E}xperience {R}eplay), a composite reinforcement learning framework that turns…",
       "date": "2026-11-24T19:00:00+00:00",
       "source": "Hugging Face Daily Papers",
       "category": "ia",
       "kind": "research",
-      "extra": "▲ 10 · [HF](https://huggingface.co/papers/2611.34079)"
-    },
-    {
-      "id": "a8b12218dc5362be",
-      "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
-      "link": "https://arxiv.org/abs/2611.32238",
-      "excerpt": "Agent-orchestrated robot systems combine the general reasoning capability of multimodal agents with the precise physical control of learned visuomotor policies. Yet such systems often fail at the moment of handoff: a policy is reliable only from a limited set of start states, while the agent may invoke it outside this…",
-      "date": "2026-11-23T19:00:00+00:00",
-      "source": "Hugging Face Daily Papers",
-      "category": "ia",
-      "kind": "research",
-      "extra": "▲ 8 · [HF](https://huggingface.co/papers/2611.32238)"
-    },
-    {
-      "id": "6533ae596c9696d4",
-      "title": "Revisiting LLMs as Context Engineers",
-      "link": "https://arxiv.org/abs/2611.30494",
-      "excerpt": "As large language models (LLMs) are used in more and more new tasks, context engineering becomes a fundamental method to efficiently steer LLMs by constructing instruction prompts or metadata without intensive training. A growing number of LLM context engineering (LCE) approaches automate the task by casting the LLM…",
-      "date": "2026-11-22T19:00:00+00:00",
-      "source": "Hugging Face Daily Papers",
-      "category": "ia",
-      "kind": "research",
-      "extra": "▲ 7 · [HF](https://huggingface.co/papers/2611.30494)"
-    },
-    {
-      "id": "2fb481c9fca185e3",
-      "title": "AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design",
-      "link": "https://arxiv.org/abs/2611.33093",
-      "excerpt": "A language-model decoder carries state between decoding steps, and in hardware a wrong state update can leave the current token correct and corrupt the output several tokens later, so a design can pass output tests and still be wrong. AIChipBench asks what LLM coding agents need to build such hardware correctly…",
-      "date": "2026-11-23T19:00:00+00:00",
-      "source": "Hugging Face Daily Papers",
-      "category": "ia",
-      "kind": "research",
-      "extra": "▲ 6 · [HF](https://huggingface.co/papers/2611.33093)"
-    },
-    {
-      "id": "5c13a8ad0ebf2f61",
-      "title": "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents",
-      "link": "https://arxiv.org/abs/2611.28244",
-      "excerpt": "Autoresearch agents, which autonomously design, run, and refine experiments, are accelerating scientific progress, particularly in AI research. However, existing agents rely on harnesses that combine multiple mechanisms, making it difficult to determine how individual components contribute to performance. We…",
-      "date": "2026-11-19T19:00:00+00:00",
-      "source": "Hugging Face Daily Papers",
-      "category": "ia",
-      "kind": "research",
-      "extra": "▲ 6 · [HF](https://huggingface.co/papers/2611.28244)"
+      "extra": "▲ 28 · [HF](https://huggingface.co/papers/2611.34043)"
     }
   ],
-  "errors": []
+  "errors": [
+    "Google DeepMind Blog: not well-formed (invalid token): line 1, column 0"
+  ]
 }
