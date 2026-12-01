@@ -21,24 +21,27 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-11-30](digests/2026/2026-11-30.md)** — 20 elementos/items
+**Última edición · Latest issue: [2026-12-01](digests/2026/2026-12-01.md)** — 28 elementos/items
 
 **🤖 Robótica · Robotics**
-- [Vehicle-Dynamics-Aware Motion Planning for Pothole-Hazard Mitigation](https://arxiv.org/abs/2611.35065) — *arXiv cs.RO (Robotics)*
-- [FDL: Foot-Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb Exoskeleton](https://arxiv.org/abs/2611.35073) — *arXiv cs.RO (Robotics)*
-- [Argus: Toward Low-Drift Human Motion Tracking with Visual-Inertial Odometry Modules](https://arxiv.org/abs/2611.35124) — *arXiv cs.RO (Robotics)*
+- [Shared-Policy Dual-Humanoid Object Carrying via an End-to-End Whole-Body Control Pipeline](https://arxiv.org/abs/2611.37971) — *arXiv cs.RO (Robotics)*
+- [Watch, Learn, Assist: Unlocking Autonomous Prosthetic Manipulation via Imitation Learning](https://arxiv.org/abs/2611.37972) — *arXiv cs.RO (Robotics)*
+- [Robot Operator: Social Robot Based on Large Language Model and Machine Learning for Real-time Phone Fraud Prevention](https://arxiv.org/abs/2611.37973) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [Hubble Studies Galaxy Similar to Milky Way](https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/) — *NASA · News Releases*
-- [APOD: 2026 November 30 – Supermoon Before Star Cluster](https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/) — *NASA · News Releases*
-- [Alpenglow Bathes Himalayas in Gold](https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/) — *NASA · News Releases*
+- [NASA Launches Foundation Model to Support Medical Research](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) — *NASA · News Releases*
+- [What’s Up: December 2026 Skywatching Tips from NASA](https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/) — *NASA · News Releases*
+- [Hubble Spots Sea of Stars](https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/) — *NASA · News Releases*
+
+**💻 Informática · Computing**
+- [AWS Bets Formal Logic Can Keep AI Agents in Line](https://spectrum.ieee.org/aws-greenlight-formal-logic-agents) — *IEEE Spectrum · Computing*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [EponaX: Recipes for Training and Deploying World-Action Models in the Real World](https://arxiv.org/abs/2611.35081) — *Hugging Face Daily Papers*
-- [LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction](https://arxiv.org/abs/2611.36088) — *Hugging Face Daily Papers*
-- [LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model](https://arxiv.org/abs/2611.37375) — *Hugging Face Daily Papers*
+- [When Does Temporal Grounding Help Video Reasoning?](https://arxiv.org/abs/2611.37452) — *Hugging Face Daily Papers*
+- [Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation](https://arxiv.org/abs/2611.41909) — *Hugging Face Daily Papers*
+- [GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion](https://arxiv.org/abs/2611.41506) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-11-30](digests/2026/2026-11-30.md) · [2026-11-29](digests/2026/2026-11-29.md) · [2026-11-28](digests/2026/2026-11-28.md) · [2026-11-27](digests/2026/2026-11-27.md) · [2026-11-26](digests/2026/2026-11-26.md) · [2026-11-25](digests/2026/2026-11-25.md) · [2026-11-24](digests/2026/2026-11-24.md) · [2026-11-23](digests/2026/2026-11-23.md) · [2026-11-22](digests/2026/2026-11-22.md) · [2026-11-21](digests/2026/2026-11-21.md)
+**Archivo reciente · Recent archive:** [2026-12-01](digests/2026/2026-12-01.md) · [2026-11-30](digests/2026/2026-11-30.md) · [2026-11-29](digests/2026/2026-11-29.md) · [2026-11-28](digests/2026/2026-11-28.md) · [2026-11-27](digests/2026/2026-11-27.md) · [2026-11-26](digests/2026/2026-11-26.md) · [2026-11-25](digests/2026/2026-11-25.md) · [2026-11-24](digests/2026/2026-11-24.md) · [2026-11-23](digests/2026/2026-11-23.md) · [2026-11-22](digests/2026/2026-11-22.md)
 
 <!-- RADAR:END -->
 
