@@ -21,27 +21,27 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-01](digests/2026/2026-12-01.md)** — 28 elementos/items
+**Última edición · Latest issue: [2026-12-03](digests/2026/2026-12-03.md)** — 18 elementos/items
 
 **🤖 Robótica · Robotics**
-- [Shared-Policy Dual-Humanoid Object Carrying via an End-to-End Whole-Body Control Pipeline](https://arxiv.org/abs/2611.37971) — *arXiv cs.RO (Robotics)*
-- [Watch, Learn, Assist: Unlocking Autonomous Prosthetic Manipulation via Imitation Learning](https://arxiv.org/abs/2611.37972) — *arXiv cs.RO (Robotics)*
-- [Robot Operator: Social Robot Based on Large Language Model and Machine Learning for Real-time Phone Fraud Prevention](https://arxiv.org/abs/2611.37973) — *arXiv cs.RO (Robotics)*
+- [SafeWorld collaborates with NVIDIA to further safety testing for robotics](https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/) — *The Robot Report*
+- [Enchanted Tools enters liquidation, seeks buyer](https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/) — *The Robot Report*
+- [RealSense left one big company. Why is it joining another?](https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/) — *The Robot Report*
 
 **🚀 Espacio · Space**
-- [NASA Launches Foundation Model to Support Medical Research](https://science.nasa.gov/science-research/biological-foundation-model-open-source/) — *NASA · News Releases*
-- [What’s Up: December 2026 Skywatching Tips from NASA](https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/) — *NASA · News Releases*
-- [Hubble Spots Sea of Stars](https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/) — *NASA · News Releases*
+- [Expedition 74 Crew Reflects on Mission, Honors Teams on Earth](https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/) — *NASA · News Releases*
+- [Approach Above Africa](https://www.nasa.gov/image-article/approach-above-africa/) — *NASA · News Releases*
+- [NASA Data Captures El Niño’s Kelvin Waves Off California Coastline](https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/) — *NASA · News Releases*
 
 **💻 Informática · Computing**
-- [AWS Bets Formal Logic Can Keep AI Agents in Line](https://spectrum.ieee.org/aws-greenlight-formal-logic-agents) — *IEEE Spectrum · Computing*
+- [With a Counterexample, Mathematicians Show That It’s an Unfair World](https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/) — *Quanta Magazine · Computer Science*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [When Does Temporal Grounding Help Video Reasoning?](https://arxiv.org/abs/2611.37452) — *Hugging Face Daily Papers*
-- [Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation](https://arxiv.org/abs/2611.41909) — *Hugging Face Daily Papers*
-- [GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion](https://arxiv.org/abs/2611.41506) — *Hugging Face Daily Papers*
+- [Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](https://arxiv.org/abs/2612.03216) — *Hugging Face Daily Papers*
+- [3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities](https://arxiv.org/abs/2612.01413) — *Hugging Face Daily Papers*
+- [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-01](digests/2026/2026-12-01.md) · [2026-11-30](digests/2026/2026-11-30.md) · [2026-11-29](digests/2026/2026-11-29.md) · [2026-11-28](digests/2026/2026-11-28.md) · [2026-11-27](digests/2026/2026-11-27.md) · [2026-11-26](digests/2026/2026-11-26.md) · [2026-11-25](digests/2026/2026-11-25.md) · [2026-11-24](digests/2026/2026-11-24.md) · [2026-11-23](digests/2026/2026-11-23.md) · [2026-11-22](digests/2026/2026-11-22.md)
+**Archivo reciente · Recent archive:** [2026-12-03](digests/2026/2026-12-03.md) · [2026-12-01](digests/2026/2026-12-01.md) · [2026-11-30](digests/2026/2026-11-30.md) · [2026-11-29](digests/2026/2026-11-29.md) · [2026-11-28](digests/2026/2026-11-28.md) · [2026-11-27](digests/2026/2026-11-27.md) · [2026-11-26](digests/2026/2026-11-26.md) · [2026-11-25](digests/2026/2026-11-25.md) · [2026-11-24](digests/2026/2026-11-24.md) · [2026-11-23](digests/2026/2026-11-23.md)
 
 <!-- RADAR:END -->
 
