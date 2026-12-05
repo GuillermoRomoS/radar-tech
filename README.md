@@ -21,24 +21,24 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-04](digests/2026/2026-12-04.md)** — 26 elementos/items
+**Última edición · Latest issue: [2026-12-05](digests/2026/2026-12-05.md)** — 16 elementos/items
 
 **🤖 Robótica · Robotics**
-- [InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning](https://arxiv.org/abs/2612.04415) — *arXiv cs.RO (Robotics)*
-- [ConVeRT: Verifying Offline VLM Constraints for Weather-Aware Driving Policy Fine-Tuning](https://arxiv.org/abs/2612.04460) — *arXiv cs.RO (Robotics)*
-- [CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation](https://arxiv.org/abs/2612.04466) — *arXiv cs.RO (Robotics)*
+- [Video Friday: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot) — *IEEE Spectrum · Robotics*
+- [Put the right intelligence in the right place](https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/) — *The Robot Report*
+- [Inbolt 3D vision runs on Universal Robots’ Gen 7 controller](https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/) — *The Robot Report*
 
 **🚀 Espacio · Space**
-- [APOD: 2026 December 4 – Northern Mercury from BepiColombo](https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/) — *NASA · News Releases*
-- [Major Storm Soaks Southern California](https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/) — *NASA · News Releases*
-- [NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years](https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/) — *NASA · News Releases*
+- [APOD: 2026 December 5 – MESSENGER’s First Day](https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/) — *NASA · News Releases*
+- [Sols 5091-5096: The Little Camera That Could](https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/) — *NASA · News Releases*
+- [Artemis III Crew Inspects Orion](https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/) — *NASA · News Releases*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation](https://arxiv.org/abs/2612.01618) — *Hugging Face Daily Papers*
-- [Time to Ground: Can GUI Grounding Match Human Efficiency?](https://arxiv.org/abs/2611.41659) — *Hugging Face Daily Papers*
-- [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086) — *Hugging Face Daily Papers*
+- [Agentic Geometric Perception](https://arxiv.org/abs/2612.06322) — *Hugging Face Daily Papers*
+- [AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://arxiv.org/abs/2612.05524) — *Hugging Face Daily Papers*
+- [From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-04](digests/2026/2026-12-04.md) · [2026-12-03](digests/2026/2026-12-03.md) · [2026-12-01](digests/2026/2026-12-01.md) · [2026-11-30](digests/2026/2026-11-30.md) · [2026-11-29](digests/2026/2026-11-29.md) · [2026-11-28](digests/2026/2026-11-28.md) · [2026-11-27](digests/2026/2026-11-27.md) · [2026-11-26](digests/2026/2026-11-26.md) · [2026-11-25](digests/2026/2026-11-25.md) · [2026-11-24](digests/2026/2026-11-24.md)
+**Archivo reciente · Recent archive:** [2026-12-05](digests/2026/2026-12-05.md) · [2026-12-04](digests/2026/2026-12-04.md) · [2026-12-03](digests/2026/2026-12-03.md) · [2026-12-01](digests/2026/2026-12-01.md) · [2026-11-30](digests/2026/2026-11-30.md) · [2026-11-29](digests/2026/2026-11-29.md) · [2026-11-28](digests/2026/2026-11-28.md) · [2026-11-27](digests/2026/2026-11-27.md) · [2026-11-26](digests/2026/2026-11-26.md) · [2026-11-25](digests/2026/2026-11-25.md)
 
 <!-- RADAR:END -->
 
