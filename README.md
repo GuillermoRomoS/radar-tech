@@ -21,24 +21,20 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-05](digests/2026/2026-12-05.md)** — 16 elementos/items
+**Última edición · Latest issue: [2026-12-06](digests/2026/2026-12-06.md)** — 8 elementos/items
 
 **🤖 Robótica · Robotics**
-- [Video Friday: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot) — *IEEE Spectrum · Robotics*
-- [Put the right intelligence in the right place](https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/) — *The Robot Report*
-- [Inbolt 3D vision runs on Universal Robots’ Gen 7 controller](https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/) — *The Robot Report*
+- [How to choose the right perception for mobile robots](https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/) — *The Robot Report*
 
 **🚀 Espacio · Space**
-- [APOD: 2026 December 5 – MESSENGER’s First Day](https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/) — *NASA · News Releases*
-- [Sols 5091-5096: The Little Camera That Could](https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/) — *NASA · News Releases*
-- [Artemis III Crew Inspects Orion](https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/) — *NASA · News Releases*
+- [APOD: 2026 December 6: Parker: Sounds of the Solar Wind](https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/) — *NASA · News Releases*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [Agentic Geometric Perception](https://arxiv.org/abs/2612.06322) — *Hugging Face Daily Papers*
-- [AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://arxiv.org/abs/2612.05524) — *Hugging Face Daily Papers*
-- [From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163) — *Hugging Face Daily Papers*
+- [CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning](https://arxiv.org/abs/2611.40817) — *Hugging Face Daily Papers*
+- [Compatible Multimodal Continual Learning Across Model Upgrades](https://arxiv.org/abs/2612.05233) — *Hugging Face Daily Papers*
+- [SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding](https://arxiv.org/abs/2612.05210) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-05](digests/2026/2026-12-05.md) · [2026-12-04](digests/2026/2026-12-04.md) · [2026-12-03](digests/2026/2026-12-03.md) · [2026-12-01](digests/2026/2026-12-01.md) · [2026-11-30](digests/2026/2026-11-30.md) · [2026-11-29](digests/2026/2026-11-29.md) · [2026-11-28](digests/2026/2026-11-28.md) · [2026-11-27](digests/2026/2026-11-27.md) · [2026-11-26](digests/2026/2026-11-26.md) · [2026-11-25](digests/2026/2026-11-25.md)
+**Archivo reciente · Recent archive:** [2026-12-06](digests/2026/2026-12-06.md) · [2026-12-05](digests/2026/2026-12-05.md) · [2026-12-04](digests/2026/2026-12-04.md) · [2026-12-03](digests/2026/2026-12-03.md) · [2026-12-01](digests/2026/2026-12-01.md) · [2026-11-30](digests/2026/2026-11-30.md) · [2026-11-29](digests/2026/2026-11-29.md) · [2026-11-28](digests/2026/2026-11-28.md) · [2026-11-27](digests/2026/2026-11-27.md) · [2026-11-26](digests/2026/2026-11-26.md)
 
 <!-- RADAR:END -->
 

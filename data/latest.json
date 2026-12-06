@@ -1,182 +1,96 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
     {
-      "id": "80433656c00da992",
-      "title": "Video Friday: The Robot You’ll Want to Hug",
-      "link": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
-      "excerpt": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos!…",
-      "date": "2026-12-04T17:00:01+00:00",
-      "source": "IEEE Spectrum · Robotics",
-      "category": "robotica",
-      "kind": "news",
-      "extra": ""
-    },
-    {
-      "id": "d73757edfd03a696",
-      "title": "Put the right intelligence in the right place",
-      "link": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
-      "excerpt": "This week's guest, Nagesh Puppala, is GM of Physical AI & Robotics at Intel Corporation, where he leads strategy and execution. The post Put the right intelligence in the right place appeared first on The Robot Report .",
-      "date": "2026-12-04T23:33:53+00:00",
+      "id": "6e0fd3be32c2c558",
+      "title": "How to choose the right perception for mobile robots",
+      "link": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+      "excerpt": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
+      "date": "2026-12-05T16:01:05+00:00",
       "source": "The Robot Report",
       "category": "robotica",
       "kind": "news",
       "extra": ""
     },
     {
-      "id": "74fb1a549de08bac",
-      "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
-      "link": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
-      "excerpt": "UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing. The post Inbolt 3D vision runs on Universal Robots’ Gen 7 controller appeared first on The Robot Report .",
-      "date": "2026-12-04T19:25:21+00:00",
-      "source": "The Robot Report",
-      "category": "robotica",
-      "kind": "news",
-      "extra": ""
-    },
-    {
-      "id": "a2f9179f47d46409",
-      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-      "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-      "excerpt": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
-      "date": "2026-12-05T05:05:00+00:00",
+      "id": "3308a36f55259612",
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "excerpt": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
+      "date": "2026-12-06T05:05:00+00:00",
       "source": "NASA · News Releases",
       "category": "espacio",
       "kind": "official",
       "extra": ""
     },
     {
-      "id": "3ccd39102b17e79c",
-      "title": "Sols 5091-5096: The Little Camera That Could",
-      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-      "excerpt": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time…",
-      "date": "2026-12-05T00:20:06+00:00",
-      "source": "NASA · News Releases",
-      "category": "espacio",
-      "kind": "official",
-      "extra": ""
+      "id": "ad1012913e8cb266",
+      "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+      "link": "https://arxiv.org/abs/2611.40817",
+      "excerpt": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding…",
+      "date": "2026-11-29T19:00:00+00:00",
+      "source": "Hugging Face Daily Papers",
+      "category": "ia",
+      "kind": "research",
+      "extra": "▲ 22 · [HF](https://huggingface.co/papers/2611.40817)"
     },
     {
-      "id": "25eda718e260dd1d",
-      "title": "Artemis III Crew Inspects Orion",
-      "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-      "excerpt": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will…",
-      "date": "2026-12-04T17:19:39+00:00",
-      "source": "NASA · News Releases",
-      "category": "espacio",
-      "kind": "official",
-      "extra": ""
-    },
-    {
-      "id": "ef122db100d7f5e5",
-      "title": "NASA, Italy to Provide Update on Moon Base Plans",
-      "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-      "excerpt": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following…",
-      "date": "2026-12-04T15:22:27+00:00",
-      "source": "NASA · News Releases",
-      "category": "espacio",
-      "kind": "official",
-      "extra": ""
-    },
-    {
-      "id": "a1bde53921bdf8e5",
-      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-      "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-      "excerpt": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can…",
-      "date": "2026-12-04T15:01:22+00:00",
-      "source": "NASA · News Releases",
-      "category": "espacio",
-      "kind": "official",
-      "extra": ""
-    },
-    {
-      "id": "29e8771219f51150",
-      "title": "BepiColombo orbiters to separate on 9–10 December",
-      "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-      "excerpt": "After travelling as a single composite spacecraft for the last eight years, the ESA/JAXA BepiColombo mission is ready to become two. On the night of 9 December, the European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter will separate from one another. This will…",
-      "date": "2026-12-04T08:05:56+00:00",
-      "source": "ESA · Top News",
-      "category": "espacio",
-      "kind": "official",
-      "extra": ""
-    },
-    {
-      "id": "3f0e92942e30fcb8",
-      "title": "Agentic Geometric Perception",
-      "link": "https://arxiv.org/abs/2612.06322",
-      "excerpt": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where…",
+      "id": "693a29768a27801b",
+      "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+      "link": "https://arxiv.org/abs/2612.05233",
+      "excerpt": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the base model is replaced mid-stream…",
       "date": "2026-12-02T19:00:00+00:00",
       "source": "Hugging Face Daily Papers",
       "category": "ia",
       "kind": "research",
-      "extra": "▲ 75 · [HF](https://huggingface.co/papers/2612.06322)"
+      "extra": "▲ 19 · [HF](https://huggingface.co/papers/2612.05233)"
     },
     {
-      "id": "2d407e4dbb175e1f",
-      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-      "link": "https://arxiv.org/abs/2612.05524",
-      "excerpt": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large…",
+      "id": "4d35268af50023e4",
+      "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+      "link": "https://arxiv.org/abs/2612.05210",
+      "excerpt": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original model, i.e., the teacher, verify it…",
       "date": "2026-12-02T19:00:00+00:00",
       "source": "Hugging Face Daily Papers",
       "category": "ia",
       "kind": "research",
-      "extra": "▲ 48 · [HF](https://huggingface.co/papers/2612.05524)"
+      "extra": "▲ 19 · [HF](https://huggingface.co/papers/2612.05210)"
     },
     {
-      "id": "f78d0196d3a32441",
-      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-      "link": "https://arxiv.org/abs/2612.05163",
-      "excerpt": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM…",
+      "id": "13d29ea2b5d4819d",
+      "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+      "link": "https://arxiv.org/abs/2612.05501",
+      "excerpt": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be specified only through that sensor. In…",
       "date": "2026-12-02T19:00:00+00:00",
       "source": "Hugging Face Daily Papers",
       "category": "ia",
       "kind": "research",
-      "extra": "▲ 39 · [HF](https://huggingface.co/papers/2612.05163)"
+      "extra": "▲ 15 · [HF](https://huggingface.co/papers/2612.05501)"
     },
     {
-      "id": "760215047e3e3191",
-      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-      "link": "https://arxiv.org/abs/2612.06137",
-      "excerpt": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a…",
+      "id": "8a95e39a69cacc44",
+      "title": "Probabilistic Transformers for Generative Models",
+      "link": "https://arxiv.org/abs/2612.05810",
+      "excerpt": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly represent and propagate token-level uncertainty without additional training. Each probabilistic token is modeled as a…",
       "date": "2026-12-02T19:00:00+00:00",
       "source": "Hugging Face Daily Papers",
       "category": "ia",
       "kind": "research",
-      "extra": "▲ 36 · [HF](https://huggingface.co/papers/2612.06137)"
+      "extra": "▲ 14 · [HF](https://huggingface.co/papers/2612.05810)"
     },
     {
-      "id": "dd3f2be66f36e672",
-      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-      "link": "https://arxiv.org/abs/2612.06310",
-      "excerpt": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video…",
-      "date": "2026-12-02T19:00:00+00:00",
+      "id": "938ee3a976e9ae9d",
+      "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+      "link": "https://arxiv.org/abs/2611.38866",
+      "excerpt": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens one at a time: each point costs a chain of dependent forward passes, and its token probabilities are only a rough guide to whether it is right. A decision model instead scores every answer in one…",
+      "date": "2026-11-27T19:00:00+00:00",
       "source": "Hugging Face Daily Papers",
       "category": "ia",
       "kind": "research",
-      "extra": "▲ 30 · [HF](https://huggingface.co/papers/2612.06310)"
-    },
-    {
-      "id": "29f5aae2cd21e507",
-      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-      "link": "https://arxiv.org/abs/2612.05986",
-      "excerpt": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video…",
-      "date": "2026-12-02T19:00:00+00:00",
-      "source": "Hugging Face Daily Papers",
-      "category": "ia",
-      "kind": "research",
-      "extra": "▲ 23 · [HF](https://huggingface.co/papers/2612.05986)"
-    },
-    {
-      "id": "977b13d55e777f24",
-      "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
-      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "excerpt": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has…",
-      "date": "2026-12-04T14:00:01+00:00",
-      "source": "IEEE Spectrum · AI",
-      "category": "ia",
-      "kind": "news",
-      "extra": ""
+      "extra": "▲ 13 · [HF](https://huggingface.co/papers/2611.38866)"
     }
   ],
-  "errors": []
+  "errors": [
+    "Google DeepMind Blog: not well-formed (invalid token): line 1, column 0"
+  ]
 }
