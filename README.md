@@ -21,20 +21,28 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-06](digests/2026/2026-12-06.md)** — 8 elementos/items
+**Última edición · Latest issue: [2026-12-07](digests/2026/2026-12-07.md)** — 22 elementos/items
 
 **🤖 Robótica · Robotics**
-- [How to choose the right perception for mobile robots](https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/) — *The Robot Report*
+- [DOLA: Latent Action Representation Learning from Delta Observations](https://arxiv.org/abs/2612.06391) — *arXiv cs.RO (Robotics)*
+- [${\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2612.06431) — *arXiv cs.RO (Robotics)*
+- [DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments](https://arxiv.org/abs/2612.06469) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [APOD: 2026 December 6: Parker: Sounds of the Solar Wind](https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/) — *NASA · News Releases*
+- [NASA Heliophysics Prize](https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/) — *NASA · News Releases*
+- [APOD: 2026 December 7 – Deep Andromeda](https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/) — *NASA · News Releases*
+- [A Greener Anatahan](https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/) — *NASA · News Releases*
+
+**💻 Informática · Computing**
+- [Brazil Bets on Building Its Own AI Capabilities](https://spectrum.ieee.org/brazil-ai-supercomputers-llms) — *IEEE Spectrum · Computing*
+- [Malaysia Builds More Chips and Data Centers, Climbing Value Chain](https://spectrum.ieee.org/malaysia-chips-data-centers) — *IEEE Spectrum · Computing*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning](https://arxiv.org/abs/2611.40817) — *Hugging Face Daily Papers*
-- [Compatible Multimodal Continual Learning Across Model Upgrades](https://arxiv.org/abs/2612.05233) — *Hugging Face Daily Papers*
-- [SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding](https://arxiv.org/abs/2612.05210) — *Hugging Face Daily Papers*
+- [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](https://arxiv.org/abs/2612.04464) — *Hugging Face Daily Papers*
+- [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](https://arxiv.org/abs/2612.07395) — *Hugging Face Daily Papers*
+- [CodeV: Taming Video Generation via Agentic Coding](https://arxiv.org/abs/2612.07890) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-06](digests/2026/2026-12-06.md) · [2026-12-05](digests/2026/2026-12-05.md) · [2026-12-04](digests/2026/2026-12-04.md) · [2026-12-03](digests/2026/2026-12-03.md) · [2026-12-01](digests/2026/2026-12-01.md) · [2026-11-30](digests/2026/2026-11-30.md) · [2026-11-29](digests/2026/2026-11-29.md) · [2026-11-28](digests/2026/2026-11-28.md) · [2026-11-27](digests/2026/2026-11-27.md) · [2026-11-26](digests/2026/2026-11-26.md)
+**Archivo reciente · Recent archive:** [2026-12-07](digests/2026/2026-12-07.md) · [2026-12-06](digests/2026/2026-12-06.md) · [2026-12-05](digests/2026/2026-12-05.md) · [2026-12-04](digests/2026/2026-12-04.md) · [2026-12-03](digests/2026/2026-12-03.md) · [2026-12-01](digests/2026/2026-12-01.md) · [2026-11-30](digests/2026/2026-11-30.md) · [2026-11-29](digests/2026/2026-11-29.md) · [2026-11-28](digests/2026/2026-11-28.md) · [2026-11-27](digests/2026/2026-11-27.md)
 
 <!-- RADAR:END -->
 
