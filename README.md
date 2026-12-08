@@ -21,28 +21,27 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-07](digests/2026/2026-12-07.md)** — 22 elementos/items
+**Última edición · Latest issue: [2026-12-08](digests/2026/2026-12-08.md)** — 26 elementos/items
 
 **🤖 Robótica · Robotics**
-- [DOLA: Latent Action Representation Learning from Delta Observations](https://arxiv.org/abs/2612.06391) — *arXiv cs.RO (Robotics)*
-- [${\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation](https://arxiv.org/abs/2612.06431) — *arXiv cs.RO (Robotics)*
-- [DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments](https://arxiv.org/abs/2612.06469) — *arXiv cs.RO (Robotics)*
+- [Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics](https://arxiv.org/abs/2612.08031) — *arXiv cs.RO (Robotics)*
+- [ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios](https://arxiv.org/abs/2612.08034) — *arXiv cs.RO (Robotics)*
+- [AsimovBM: Toward Automatic Evaluation of Human-Perceived Traits in Physical AI Robots](https://arxiv.org/abs/2612.08036) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [NASA Heliophysics Prize](https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/) — *NASA · News Releases*
-- [APOD: 2026 December 7 – Deep Andromeda](https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/) — *NASA · News Releases*
-- [A Greener Anatahan](https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/) — *NASA · News Releases*
+- [APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope](https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/) — *NASA · News Releases*
+- [Flooding Along the Saint Johns River](https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/) — *NASA · News Releases*
+- [NASA’s Roman Space Telescope First Images Revealed](https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/) — *NASA · News Releases*
 
 **💻 Informática · Computing**
-- [Brazil Bets on Building Its Own AI Capabilities](https://spectrum.ieee.org/brazil-ai-supercomputers-llms) — *IEEE Spectrum · Computing*
-- [Malaysia Builds More Chips and Data Centers, Climbing Value Chain](https://spectrum.ieee.org/malaysia-chips-data-centers) — *IEEE Spectrum · Computing*
+- [Secret AI Discoveries Prompt Cryptographers to Sound the Alarm](https://spectrum.ieee.org/rsa-cryptography-ai-nsa) — *IEEE Spectrum · Computing*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](https://arxiv.org/abs/2612.04464) — *Hugging Face Daily Papers*
-- [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](https://arxiv.org/abs/2612.07395) — *Hugging Face Daily Papers*
-- [CodeV: Taming Video Generation via Agentic Coding](https://arxiv.org/abs/2612.07890) — *Hugging Face Daily Papers*
+- [Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://arxiv.org/abs/2612.11222) — *Hugging Face Daily Papers*
+- [LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2612.11533) — *Hugging Face Daily Papers*
+- [ManyUp: Multi-View Any Feature Upsampling](https://arxiv.org/abs/2612.10935) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-07](digests/2026/2026-12-07.md) · [2026-12-06](digests/2026/2026-12-06.md) · [2026-12-05](digests/2026/2026-12-05.md) · [2026-12-04](digests/2026/2026-12-04.md) · [2026-12-03](digests/2026/2026-12-03.md) · [2026-12-01](digests/2026/2026-12-01.md) · [2026-11-30](digests/2026/2026-11-30.md) · [2026-11-29](digests/2026/2026-11-29.md) · [2026-11-28](digests/2026/2026-11-28.md) · [2026-11-27](digests/2026/2026-11-27.md)
+**Archivo reciente · Recent archive:** [2026-12-08](digests/2026/2026-12-08.md) · [2026-12-07](digests/2026/2026-12-07.md) · [2026-12-06](digests/2026/2026-12-06.md) · [2026-12-05](digests/2026/2026-12-05.md) · [2026-12-04](digests/2026/2026-12-04.md) · [2026-12-03](digests/2026/2026-12-03.md) · [2026-12-01](digests/2026/2026-12-01.md) · [2026-11-30](digests/2026/2026-11-30.md) · [2026-11-29](digests/2026/2026-11-29.md) · [2026-11-28](digests/2026/2026-11-28.md)
 
 <!-- RADAR:END -->
 
