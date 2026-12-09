@@ -21,27 +21,24 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-08](digests/2026/2026-12-08.md)** — 26 elementos/items
+**Última edición · Latest issue: [2026-12-09](digests/2026/2026-12-09.md)** — 26 elementos/items
 
 **🤖 Robótica · Robotics**
-- [Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics](https://arxiv.org/abs/2612.08031) — *arXiv cs.RO (Robotics)*
-- [ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios](https://arxiv.org/abs/2612.08034) — *arXiv cs.RO (Robotics)*
-- [AsimovBM: Toward Automatic Evaluation of Human-Perceived Traits in Physical AI Robots](https://arxiv.org/abs/2612.08036) — *arXiv cs.RO (Robotics)*
+- [Awomo-0.5 Technical Report](https://arxiv.org/abs/2612.11741) — *arXiv cs.RO (Robotics)*
+- [ThermoWeaver: Thermal Data Policies for Task-Valid Manipulation Data](https://arxiv.org/abs/2612.11780) — *arXiv cs.RO (Robotics)*
+- [Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents](https://arxiv.org/abs/2612.11787) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope](https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/) — *NASA · News Releases*
-- [Flooding Along the Saint Johns River](https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/) — *NASA · News Releases*
-- [NASA’s Roman Space Telescope First Images Revealed](https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/) — *NASA · News Releases*
-
-**💻 Informática · Computing**
-- [Secret AI Discoveries Prompt Cryptographers to Sound the Alarm](https://spectrum.ieee.org/rsa-cryptography-ai-nsa) — *IEEE Spectrum · Computing*
+- [A Colorful View from the International Space Station](https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/) — *NASA · News Releases*
+- [NASA Missions Benefit US Economy with Jobs, New Technologies](https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/) — *NASA · News Releases*
+- [NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon](https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/) — *NASA · News Releases*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://arxiv.org/abs/2612.11222) — *Hugging Face Daily Papers*
-- [LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2612.11533) — *Hugging Face Daily Papers*
-- [ManyUp: Multi-View Any Feature Upsampling](https://arxiv.org/abs/2612.10935) — *Hugging Face Daily Papers*
+- [ECOS: Exploration-Calibrated On-Policy Self-Distillation](https://arxiv.org/abs/2612.09310) — *Hugging Face Daily Papers*
+- [Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](https://arxiv.org/abs/2612.11567) — *Hugging Face Daily Papers*
+- [RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://arxiv.org/abs/2612.12838) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-08](digests/2026/2026-12-08.md) · [2026-12-07](digests/2026/2026-12-07.md) · [2026-12-06](digests/2026/2026-12-06.md) · [2026-12-05](digests/2026/2026-12-05.md) · [2026-12-04](digests/2026/2026-12-04.md) · [2026-12-03](digests/2026/2026-12-03.md) · [2026-12-01](digests/2026/2026-12-01.md) · [2026-11-30](digests/2026/2026-11-30.md) · [2026-11-29](digests/2026/2026-11-29.md) · [2026-11-28](digests/2026/2026-11-28.md)
+**Archivo reciente · Recent archive:** [2026-12-09](digests/2026/2026-12-09.md) · [2026-12-08](digests/2026/2026-12-08.md) · [2026-12-07](digests/2026/2026-12-07.md) · [2026-12-06](digests/2026/2026-12-06.md) · [2026-12-05](digests/2026/2026-12-05.md) · [2026-12-04](digests/2026/2026-12-04.md) · [2026-12-03](digests/2026/2026-12-03.md) · [2026-12-01](digests/2026/2026-12-01.md) · [2026-11-30](digests/2026/2026-11-30.md) · [2026-11-29](digests/2026/2026-11-29.md)
 
 <!-- RADAR:END -->
 
