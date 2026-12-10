@@ -21,24 +21,24 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-09](digests/2026/2026-12-09.md)** — 26 elementos/items
+**Última edición · Latest issue: [2026-12-10](digests/2026/2026-12-10.md)** — 26 elementos/items
 
 **🤖 Robótica · Robotics**
-- [Awomo-0.5 Technical Report](https://arxiv.org/abs/2612.11741) — *arXiv cs.RO (Robotics)*
-- [ThermoWeaver: Thermal Data Policies for Task-Valid Manipulation Data](https://arxiv.org/abs/2612.11780) — *arXiv cs.RO (Robotics)*
-- [Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents](https://arxiv.org/abs/2612.11787) — *arXiv cs.RO (Robotics)*
+- [Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation](https://arxiv.org/abs/2612.13773) — *arXiv cs.RO (Robotics)*
+- [Designing a Rigid-Panel Robot Mouth for Animation and Practical Effects](https://arxiv.org/abs/2612.13795) — *arXiv cs.RO (Robotics)*
+- [Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations](https://arxiv.org/abs/2612.13810) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [A Colorful View from the International Space Station](https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/) — *NASA · News Releases*
-- [NASA Missions Benefit US Economy with Jobs, New Technologies](https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/) — *NASA · News Releases*
-- [NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon](https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/) — *NASA · News Releases*
+- [NASA’s Space Station Research Advances Future Moon, Mars Infrastructure](https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/) — *NASA · News Releases*
+- [Replica Spacesuit at Embassy of Italy](https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/) — *NASA · News Releases*
+- [NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies](https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/) — *NASA · News Releases*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [ECOS: Exploration-Calibrated On-Policy Self-Distillation](https://arxiv.org/abs/2612.09310) — *Hugging Face Daily Papers*
-- [Armil: Verifiable Recursive Self-Improvement of AI Infrastructure](https://arxiv.org/abs/2612.11567) — *Hugging Face Daily Papers*
-- [RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research](https://arxiv.org/abs/2612.12838) — *Hugging Face Daily Papers*
+- [CausalViT: A Native Causal Vision Encoder at Million-Token Scale](https://arxiv.org/abs/2612.11463) — *Hugging Face Daily Papers*
+- [WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales](https://arxiv.org/abs/2612.15097) — *Hugging Face Daily Papers*
+- [Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications](https://arxiv.org/abs/2612.13254) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-09](digests/2026/2026-12-09.md) · [2026-12-08](digests/2026/2026-12-08.md) · [2026-12-07](digests/2026/2026-12-07.md) · [2026-12-06](digests/2026/2026-12-06.md) · [2026-12-05](digests/2026/2026-12-05.md) · [2026-12-04](digests/2026/2026-12-04.md) · [2026-12-03](digests/2026/2026-12-03.md) · [2026-12-01](digests/2026/2026-12-01.md) · [2026-11-30](digests/2026/2026-11-30.md) · [2026-11-29](digests/2026/2026-11-29.md)
+**Archivo reciente · Recent archive:** [2026-12-10](digests/2026/2026-12-10.md) · [2026-12-09](digests/2026/2026-12-09.md) · [2026-12-08](digests/2026/2026-12-08.md) · [2026-12-07](digests/2026/2026-12-07.md) · [2026-12-06](digests/2026/2026-12-06.md) · [2026-12-05](digests/2026/2026-12-05.md) · [2026-12-04](digests/2026/2026-12-04.md) · [2026-12-03](digests/2026/2026-12-03.md) · [2026-12-01](digests/2026/2026-12-01.md) · [2026-11-30](digests/2026/2026-11-30.md)
 
 <!-- RADAR:END -->
 
