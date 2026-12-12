@@ -21,24 +21,25 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-11](digests/2026/2026-12-11.md)** — 29 elementos/items
+**Última edición · Latest issue: [2026-12-12](digests/2026/2026-12-12.md)** — 13 elementos/items
 
 **🤖 Robótica · Robotics**
-- [OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering](https://arxiv.org/abs/2612.15629) — *arXiv cs.RO (Robotics)*
-- [A Kresling Origami Locomotor with Adaptive Control for Granular Terrain Mobility](https://arxiv.org/abs/2612.15687) — *arXiv cs.RO (Robotics)*
-- [How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control](https://arxiv.org/abs/2612.15817) — *arXiv cs.RO (Robotics)*
+- [The hidden data problem holding back physical AI](https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/) — *The Robot Report*
 
 **🚀 Espacio · Space**
-- [Historical Wind Tunnel Gallery](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/) — *NASA · News Releases*
-- [Basic Object Motion](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/) — *NASA · News Releases*
-- [Motion of Free Falling Object](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/) — *NASA · News Releases*
+- [APOD: 2026 December 12 – Phaethon’s Brood](https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/) — *NASA · News Releases*
+- [Aircraft Motion – Newton’s first law](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/) — *NASA · News Releases*
+- [Aircraft Translations](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/) — *NASA · News Releases*
+
+**💻 Informática · Computing**
+- [Forensic Analysis Reveals Chip Origins of Open-Weight AI Models](https://spectrum.ieee.org/ai-model-forensics-chip-origins) — *IEEE Spectrum · Computing*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications](https://arxiv.org/abs/2612.17181) — *Hugging Face Daily Papers*
-- [Object Anchor:Scaling Instance-Centric Generative Video Rendering](https://arxiv.org/abs/2612.14777) — *Hugging Face Daily Papers*
-- [Understanding and Harnessing Latent Knowledge in Large Foundation Models](https://arxiv.org/abs/2612.17246) — *Hugging Face Daily Papers*
+- [Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast](https://arxiv.org/abs/2612.15464) — *Hugging Face Daily Papers*
+- [StruC: Structured SVG Generation via Contour Latent Flow](https://arxiv.org/abs/2612.15910) — *Hugging Face Daily Papers*
+- [Code as Pixels: Language Model Programs for Better Image Diffusion](https://arxiv.org/abs/2612.17346) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-11](digests/2026/2026-12-11.md) · [2026-12-10](digests/2026/2026-12-10.md) · [2026-12-09](digests/2026/2026-12-09.md) · [2026-12-08](digests/2026/2026-12-08.md) · [2026-12-07](digests/2026/2026-12-07.md) · [2026-12-06](digests/2026/2026-12-06.md) · [2026-12-05](digests/2026/2026-12-05.md) · [2026-12-04](digests/2026/2026-12-04.md) · [2026-12-03](digests/2026/2026-12-03.md) · [2026-12-01](digests/2026/2026-12-01.md)
+**Archivo reciente · Recent archive:** [2026-12-12](digests/2026/2026-12-12.md) · [2026-12-11](digests/2026/2026-12-11.md) · [2026-12-10](digests/2026/2026-12-10.md) · [2026-12-09](digests/2026/2026-12-09.md) · [2026-12-08](digests/2026/2026-12-08.md) · [2026-12-07](digests/2026/2026-12-07.md) · [2026-12-06](digests/2026/2026-12-06.md) · [2026-12-05](digests/2026/2026-12-05.md) · [2026-12-04](digests/2026/2026-12-04.md) · [2026-12-03](digests/2026/2026-12-03.md)
 
 <!-- RADAR:END -->
 
