@@ -1,151 +1,94 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
     {
-      "id": "e7e142fa6c8ebd64",
-      "title": "The hidden data problem holding back physical AI",
-      "link": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
-      "excerpt": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
-      "date": "2026-12-11T22:37:08+00:00",
-      "source": "The Robot Report",
-      "category": "robotica",
-      "kind": "news",
-      "extra": ""
-    },
-    {
-      "id": "0d37df0cd30417dd",
-      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-      "excerpt": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
-      "date": "2026-12-12T05:05:00+00:00",
+      "id": "4965e00c215bd77a",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "excerpt": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20…",
+      "date": "2026-12-13T16:59:26+00:00",
       "source": "NASA · News Releases",
       "category": "espacio",
       "kind": "official",
       "extra": ""
     },
     {
-      "id": "d6cdd79b7c82ee2f",
-      "title": "Aircraft Motion – Newton’s first law",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless…",
-      "date": "2026-12-11T17:03:30+00:00",
+      "id": "48895e9bd38bc520",
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "excerpt": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
+      "date": "2026-12-13T05:05:00+00:00",
       "source": "NASA · News Releases",
       "category": "espacio",
       "kind": "official",
       "extra": ""
     },
     {
-      "id": "c2535ec05fef27d0",
-      "title": "Aircraft Translations",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
-      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In…",
-      "date": "2026-12-11T17:03:11+00:00",
-      "source": "NASA · News Releases",
-      "category": "espacio",
-      "kind": "official",
-      "extra": ""
-    },
-    {
-      "id": "7fa4b0340397559a",
-      "title": "Airplane Parts and Function",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
-      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the…",
-      "date": "2026-12-11T17:02:03+00:00",
-      "source": "NASA · News Releases",
-      "category": "espacio",
-      "kind": "official",
-      "extra": ""
-    },
-    {
-      "id": "0105148a60f009a9",
-      "title": "Fuselage",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
-      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which…",
-      "date": "2026-12-11T17:01:46+00:00",
-      "source": "NASA · News Releases",
-      "category": "espacio",
-      "kind": "official",
-      "extra": ""
-    },
-    {
-      "id": "607c8c437140a11b",
-      "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
-      "link": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
-      "excerpt": "Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful chips is one thing. Enforcing where the chips are and who is…",
-      "date": "2026-12-12T14:00:01+00:00",
-      "source": "IEEE Spectrum · Computing",
-      "category": "informatica",
-      "kind": "news",
-      "extra": ""
-    },
-    {
-      "id": "6cf17c6e476e7a9a",
-      "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
-      "link": "https://arxiv.org/abs/2612.15464",
-      "excerpt": "Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of…",
+      "id": "a95ade6afc2893ae",
+      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+      "link": "https://arxiv.org/abs/2612.14377",
+      "excerpt": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control, and local views lose…",
       "date": "2026-12-08T19:00:00+00:00",
       "source": "Hugging Face Daily Papers",
       "category": "ia",
       "kind": "research",
-      "extra": "▲ 42 · [HF](https://huggingface.co/papers/2612.15464)"
+      "extra": "▲ 34 · [HF](https://huggingface.co/papers/2612.14377)"
     },
     {
-      "id": "2aee76044e8bc12b",
-      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
-      "link": "https://arxiv.org/abs/2612.15910",
-      "excerpt": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spatially structured contour…",
+      "id": "c33f122d75cf2b45",
+      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+      "link": "https://arxiv.org/abs/2611.38678",
+      "excerpt": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is…",
+      "date": "2026-11-27T19:00:00+00:00",
+      "source": "Hugging Face Daily Papers",
+      "category": "ia",
+      "kind": "research",
+      "extra": "▲ 31 · [HF](https://huggingface.co/papers/2611.38678)"
+    },
+    {
+      "id": "40f5a477b050b261",
+      "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+      "link": "https://arxiv.org/abs/2612.16851",
+      "excerpt": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily available for newly generated…",
+      "date": "2026-12-09T19:00:00+00:00",
+      "source": "Hugging Face Daily Papers",
+      "category": "ia",
+      "kind": "research",
+      "extra": "▲ 31 · [HF](https://huggingface.co/papers/2612.16851)"
+    },
+    {
+      "id": "44a598c01a3f65e0",
+      "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+      "link": "https://arxiv.org/abs/2612.17335",
+      "excerpt": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping regions, which…",
+      "date": "2026-12-09T19:00:00+00:00",
+      "source": "Hugging Face Daily Papers",
+      "category": "ia",
+      "kind": "research",
+      "extra": "▲ 29 · [HF](https://huggingface.co/papers/2612.17335)"
+    },
+    {
+      "id": "5e918d586cb7fe50",
+      "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
+      "link": "https://arxiv.org/abs/2612.14489",
+      "excerpt": "Distillation from large pretrained vision transformers (ViTs) has made compact ViT backbones competitive for real-time object detection. Yet among the real-time DETRs we compare, ViT-based models tend to lag behind their CNN-based counterparts on small objects at comparable overall accuracy. This gap motivates us to…",
       "date": "2026-12-08T19:00:00+00:00",
       "source": "Hugging Face Daily Papers",
       "category": "ia",
       "kind": "research",
-      "extra": "▲ 40 · [HF](https://huggingface.co/papers/2612.15910)"
+      "extra": "▲ 28 · [HF](https://huggingface.co/papers/2612.14489)"
     },
     {
-      "id": "bafc26aba5e46303",
-      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-      "link": "https://arxiv.org/abs/2612.17346",
-      "excerpt": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial…",
+      "id": "2b7ed072fd5bf204",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "link": "https://arxiv.org/abs/2612.17336",
+      "excerpt": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation…",
       "date": "2026-12-09T19:00:00+00:00",
       "source": "Hugging Face Daily Papers",
       "category": "ia",
       "kind": "research",
-      "extra": "▲ 36 · [HF](https://huggingface.co/papers/2612.17346)"
-    },
-    {
-      "id": "309eba1eae44a3c5",
-      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
-      "link": "https://arxiv.org/abs/2612.15230",
-      "excerpt": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and…",
-      "date": "2026-12-08T19:00:00+00:00",
-      "source": "Hugging Face Daily Papers",
-      "category": "ia",
-      "kind": "research",
-      "extra": "▲ 33 · [HF](https://huggingface.co/papers/2612.15230)"
-    },
-    {
-      "id": "61ffe75f87081a93",
-      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
-      "link": "https://arxiv.org/abs/2612.16321",
-      "excerpt": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capabilities for noisy open-world scenes and deep domain expertise for shoppers, merchants, and…",
-      "date": "2026-12-09T19:00:00+00:00",
-      "source": "Hugging Face Daily Papers",
-      "category": "ia",
-      "kind": "research",
-      "extra": "▲ 32 · [HF](https://huggingface.co/papers/2612.16321)"
-    },
-    {
-      "id": "67293e50a308573f",
-      "title": "Can Coding Agents Build Search Engines?",
-      "link": "https://arxiv.org/abs/2612.16984",
-      "excerpt": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises…",
-      "date": "2026-12-09T19:00:00+00:00",
-      "source": "Hugging Face Daily Papers",
-      "category": "ia",
-      "kind": "research",
-      "extra": "▲ 31 · [HF](https://huggingface.co/papers/2612.16984)"
+      "extra": "▲ 26 · [HF](https://huggingface.co/papers/2612.17336)"
     }
   ],
-  "errors": [
-    "Google DeepMind Blog: not well-formed (invalid token): line 1, column 0"
-  ]
+  "errors": []
 }

@@ -21,25 +21,18 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-12](digests/2026/2026-12-12.md)** — 13 elementos/items
-
-**🤖 Robótica · Robotics**
-- [The hidden data problem holding back physical AI](https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/) — *The Robot Report*
+**Última edición · Latest issue: [2026-12-13](digests/2026/2026-12-13.md)** — 8 elementos/items
 
 **🚀 Espacio · Space**
-- [APOD: 2026 December 12 – Phaethon’s Brood](https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/) — *NASA · News Releases*
-- [Aircraft Motion – Newton’s first law](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/) — *NASA · News Releases*
-- [Aircraft Translations](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/) — *NASA · News Releases*
-
-**💻 Informática · Computing**
-- [Forensic Analysis Reveals Chip Origins of Open-Weight AI Models](https://spectrum.ieee.org/ai-model-forensics-chip-origins) — *IEEE Spectrum · Computing*
+- [Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year](https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/) — *NASA · News Releases*
+- [APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes](https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/) — *NASA · News Releases*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast](https://arxiv.org/abs/2612.15464) — *Hugging Face Daily Papers*
-- [StruC: Structured SVG Generation via Contour Latent Flow](https://arxiv.org/abs/2612.15910) — *Hugging Face Daily Papers*
-- [Code as Pixels: Language Model Programs for Better Image Diffusion](https://arxiv.org/abs/2612.17346) — *Hugging Face Daily Papers*
+- [MobileRUA: An Agent Framework for Household Mobile Manipulation](https://arxiv.org/abs/2612.14377) — *Hugging Face Daily Papers*
+- [Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation](https://arxiv.org/abs/2611.38678) — *Hugging Face Daily Papers*
+- [Planopolis: From a Single Layout to a Realistic 3D Urban World](https://arxiv.org/abs/2612.16851) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-12](digests/2026/2026-12-12.md) · [2026-12-11](digests/2026/2026-12-11.md) · [2026-12-10](digests/2026/2026-12-10.md) · [2026-12-09](digests/2026/2026-12-09.md) · [2026-12-08](digests/2026/2026-12-08.md) · [2026-12-07](digests/2026/2026-12-07.md) · [2026-12-06](digests/2026/2026-12-06.md) · [2026-12-05](digests/2026/2026-12-05.md) · [2026-12-04](digests/2026/2026-12-04.md) · [2026-12-03](digests/2026/2026-12-03.md)
+**Archivo reciente · Recent archive:** [2026-12-13](digests/2026/2026-12-13.md) · [2026-12-12](digests/2026/2026-12-12.md) · [2026-12-11](digests/2026/2026-12-11.md) · [2026-12-10](digests/2026/2026-12-10.md) · [2026-12-09](digests/2026/2026-12-09.md) · [2026-12-08](digests/2026/2026-12-08.md) · [2026-12-07](digests/2026/2026-12-07.md) · [2026-12-06](digests/2026/2026-12-06.md) · [2026-12-05](digests/2026/2026-12-05.md) · [2026-12-04](digests/2026/2026-12-04.md)
 
 <!-- RADAR:END -->
 
