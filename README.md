@@ -21,7 +21,7 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-16](digests/2026/2026-12-16.md)** — 27 elementos/items
+**Última edición · Latest issue: [2026-12-16](digests/2026/2026-12-16.md)** — 51 elementos/items
 
 **🤖 Robótica · Robotics**
 - [Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models](https://arxiv.org/abs/2612.19197) — *arXiv cs.RO (Robotics)*
@@ -32,6 +32,9 @@
 - [Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors](https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/) — *NASA · News Releases*
 - [NASA Sets Coverage for Crew-13 Dragon Space Station Relocation](https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/) — *NASA · News Releases*
 - [Great Egret at NASA Kennedy](https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/) — *NASA · News Releases*
+
+**💻 Informática · Computing**
+- [The Solution to AI Slop Code May Be Formal Verification](https://spectrum.ieee.org/formal-verification-code) — *IEEE Spectrum · Computing*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
 - [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](https://arxiv.org/abs/2612.18501) — *Hugging Face Daily Papers*
