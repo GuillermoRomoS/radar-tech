@@ -21,24 +21,24 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-14](digests/2026/2026-12-14.md)** — 26 elementos/items
+**Última edición · Latest issue: [2026-12-16](digests/2026/2026-12-16.md)** — 27 elementos/items
 
 **🤖 Robótica · Robotics**
-- [What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?](https://arxiv.org/abs/2612.17522) — *arXiv cs.RO (Robotics)*
-- [Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners](https://arxiv.org/abs/2612.17541) — *arXiv cs.RO (Robotics)*
-- [Keeping Features in View: Interval-Certified Visibility and Convergence of Hybrid Visual Servoing Under Sampled-Data Control](https://arxiv.org/abs/2612.17563) — *arXiv cs.RO (Robotics)*
+- [Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models](https://arxiv.org/abs/2612.19197) — *arXiv cs.RO (Robotics)*
+- [Online RL Must Earn Control of the Robot](https://arxiv.org/abs/2612.19296) — *arXiv cs.RO (Robotics)*
+- [Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy](https://arxiv.org/abs/2612.19314) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [NASA Invites Media to Boeing’s Starliner Launch](https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/) — *NASA · News Releases*
-- [Cyclones Spinning in Opposite Directions](https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/) — *NASA · News Releases*
-- [NASA Data to Discovery Challenge](https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/) — *NASA · News Releases*
+- [Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors](https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/) — *NASA · News Releases*
+- [NASA Sets Coverage for Crew-13 Dragon Space Station Relocation](https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/) — *NASA · News Releases*
+- [Great Egret at NASA Kennedy](https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/) — *NASA · News Releases*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence](https://arxiv.org/abs/2612.16318) — *Hugging Face Daily Papers*
-- [From My Robot to Yours: Turning Local Experience into Transferable Robot Skills](https://arxiv.org/abs/2612.17072) — *Hugging Face Daily Papers*
-- [Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627) — *Hugging Face Daily Papers*
+- [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](https://arxiv.org/abs/2612.18501) — *Hugging Face Daily Papers*
+- [ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038) — *Hugging Face Daily Papers*
+- [NexTron: Next-Generation Training Engine for Frontier Models](https://arxiv.org/abs/2612.20313) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-14](digests/2026/2026-12-14.md) · [2026-12-13](digests/2026/2026-12-13.md) · [2026-12-12](digests/2026/2026-12-12.md) · [2026-12-11](digests/2026/2026-12-11.md) · [2026-12-10](digests/2026/2026-12-10.md) · [2026-12-09](digests/2026/2026-12-09.md) · [2026-12-08](digests/2026/2026-12-08.md) · [2026-12-07](digests/2026/2026-12-07.md) · [2026-12-06](digests/2026/2026-12-06.md) · [2026-12-05](digests/2026/2026-12-05.md)
+**Archivo reciente · Recent archive:** [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md) · [2026-12-13](digests/2026/2026-12-13.md) · [2026-12-12](digests/2026/2026-12-12.md) · [2026-12-11](digests/2026/2026-12-11.md) · [2026-12-10](digests/2026/2026-12-10.md) · [2026-12-09](digests/2026/2026-12-09.md) · [2026-12-08](digests/2026/2026-12-08.md) · [2026-12-07](digests/2026/2026-12-07.md) · [2026-12-06](digests/2026/2026-12-06.md)
 
 <!-- RADAR:END -->
 
