@@ -21,27 +21,24 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-16](digests/2026/2026-12-16.md)** — 51 elementos/items
+**Última edición · Latest issue: [2026-12-17](digests/2026/2026-12-17.md)** — 27 elementos/items
 
 **🤖 Robótica · Robotics**
-- [Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models](https://arxiv.org/abs/2612.19197) — *arXiv cs.RO (Robotics)*
-- [Online RL Must Earn Control of the Robot](https://arxiv.org/abs/2612.19296) — *arXiv cs.RO (Robotics)*
-- [Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy](https://arxiv.org/abs/2612.19314) — *arXiv cs.RO (Robotics)*
+- [Geometry and collective bubble response govern force generation in bubble-driven acoustic robots](https://arxiv.org/abs/2612.25162) — *arXiv cs.RO (Robotics)*
+- [Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum World Action Modeling Framework](https://arxiv.org/abs/2612.25164) — *arXiv cs.RO (Robotics)*
+- [AMPLIFIED: A Modular Toolchain for Evaluating Deliberative Planning and Verifiable Execution in Robotics](https://arxiv.org/abs/2612.25167) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors](https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/) — *NASA · News Releases*
-- [NASA Sets Coverage for Crew-13 Dragon Space Station Relocation](https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/) — *NASA · News Releases*
-- [Great Egret at NASA Kennedy](https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/) — *NASA · News Releases*
-
-**💻 Informática · Computing**
-- [The Solution to AI Slop Code May Be Formal Verification](https://spectrum.ieee.org/formal-verification-code) — *IEEE Spectrum · Computing*
+- [APOD: 2026 December 17 – Geminids Between Winter Walnut Trees](https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/) — *NASA · News Releases*
+- [Terra’s Parting Shot](https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/) — *NASA · News Releases*
+- [Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim](https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/) — *NASA · News Releases*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](https://arxiv.org/abs/2612.18501) — *Hugging Face Daily Papers*
-- [ArcheOne-3D: Grounding Any 3D Object in the Wild](https://arxiv.org/abs/2612.19038) — *Hugging Face Daily Papers*
-- [NexTron: Next-Generation Training Engine for Frontier Models](https://arxiv.org/abs/2612.20313) — *Hugging Face Daily Papers*
+- [What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction](https://arxiv.org/abs/2612.11568) — *Hugging Face Daily Papers*
+- [Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](https://arxiv.org/abs/2612.25958) — *Hugging Face Daily Papers*
+- [Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI](https://arxiv.org/abs/2612.21936) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md) · [2026-12-13](digests/2026/2026-12-13.md) · [2026-12-12](digests/2026/2026-12-12.md) · [2026-12-11](digests/2026/2026-12-11.md) · [2026-12-10](digests/2026/2026-12-10.md) · [2026-12-09](digests/2026/2026-12-09.md) · [2026-12-08](digests/2026/2026-12-08.md) · [2026-12-07](digests/2026/2026-12-07.md) · [2026-12-06](digests/2026/2026-12-06.md)
+**Archivo reciente · Recent archive:** [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md) · [2026-12-13](digests/2026/2026-12-13.md) · [2026-12-12](digests/2026/2026-12-12.md) · [2026-12-11](digests/2026/2026-12-11.md) · [2026-12-10](digests/2026/2026-12-10.md) · [2026-12-09](digests/2026/2026-12-09.md) · [2026-12-08](digests/2026/2026-12-08.md) · [2026-12-07](digests/2026/2026-12-07.md)
 
 <!-- RADAR:END -->
 
