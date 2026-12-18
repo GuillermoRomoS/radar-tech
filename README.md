@@ -21,24 +21,24 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-17](digests/2026/2026-12-17.md)** — 27 elementos/items
+**Última edición · Latest issue: [2026-12-18](digests/2026/2026-12-18.md)** — 23 elementos/items
 
 **🤖 Robótica · Robotics**
-- [Geometry and collective bubble response govern force generation in bubble-driven acoustic robots](https://arxiv.org/abs/2612.25162) — *arXiv cs.RO (Robotics)*
-- [Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum World Action Modeling Framework](https://arxiv.org/abs/2612.25164) — *arXiv cs.RO (Robotics)*
-- [AMPLIFIED: A Modular Toolchain for Evaluating Deliberative Planning and Verifiable Execution in Robotics](https://arxiv.org/abs/2612.25167) — *arXiv cs.RO (Robotics)*
+- [Offline Abstract World Model for Autonomous Racing from LiDAR](https://arxiv.org/abs/2612.27239) — *arXiv cs.RO (Robotics)*
+- [Online Predictive Coding for Adaptive Shape Control of Soft Robots](https://arxiv.org/abs/2612.27250) — *arXiv cs.RO (Robotics)*
+- [AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control](https://arxiv.org/abs/2612.27251) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [APOD: 2026 December 17 – Geminids Between Winter Walnut Trees](https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/) — *NASA · News Releases*
-- [Terra’s Parting Shot](https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/) — *NASA · News Releases*
-- [Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim](https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/) — *NASA · News Releases*
+- [Perseverance Update: The Martian Graffiti Artist](https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/) — *NASA · News Releases*
+- [APOD: 2026 December 18 – Candidate GRB Lens Pair](https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/) — *NASA · News Releases*
+- [A Gold View of the Blue Planet](https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/) — *NASA · News Releases*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction](https://arxiv.org/abs/2612.11568) — *Hugging Face Daily Papers*
-- [Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](https://arxiv.org/abs/2612.25958) — *Hugging Face Daily Papers*
-- [Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI](https://arxiv.org/abs/2612.21936) — *Hugging Face Daily Papers*
+- [AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks](https://arxiv.org/abs/2612.23279) — *Hugging Face Daily Papers*
+- [WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://arxiv.org/abs/2612.29238) — *Hugging Face Daily Papers*
+- [COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks](https://arxiv.org/abs/2612.27404) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md) · [2026-12-13](digests/2026/2026-12-13.md) · [2026-12-12](digests/2026/2026-12-12.md) · [2026-12-11](digests/2026/2026-12-11.md) · [2026-12-10](digests/2026/2026-12-10.md) · [2026-12-09](digests/2026/2026-12-09.md) · [2026-12-08](digests/2026/2026-12-08.md) · [2026-12-07](digests/2026/2026-12-07.md)
+**Archivo reciente · Recent archive:** [2026-12-18](digests/2026/2026-12-18.md) · [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md) · [2026-12-13](digests/2026/2026-12-13.md) · [2026-12-12](digests/2026/2026-12-12.md) · [2026-12-11](digests/2026/2026-12-11.md) · [2026-12-10](digests/2026/2026-12-10.md) · [2026-12-09](digests/2026/2026-12-09.md) · [2026-12-08](digests/2026/2026-12-08.md)
 
 <!-- RADAR:END -->
 
