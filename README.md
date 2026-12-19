@@ -21,24 +21,24 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-18](digests/2026/2026-12-18.md)** — 23 elementos/items
+**Última edición · Latest issue: [2026-12-19](digests/2026/2026-12-19.md)** — 17 elementos/items
 
 **🤖 Robótica · Robotics**
-- [Offline Abstract World Model for Autonomous Racing from LiDAR](https://arxiv.org/abs/2612.27239) — *arXiv cs.RO (Robotics)*
-- [Online Predictive Coding for Adaptive Shape Control of Soft Robots](https://arxiv.org/abs/2612.27250) — *arXiv cs.RO (Robotics)*
-- [AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control](https://arxiv.org/abs/2612.27251) — *arXiv cs.RO (Robotics)*
+- [Boston Dynamics targets 2x speed improvement after Atlas pilot](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/) — *The Robot Report*
+- [CreateMe wants to use robots to change how we make clothes, starting with T-shirts](https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/) — *The Robot Report*
+- [Intel’s VP of robotics on how physical AI can move from demos to deployments](https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/) — *The Robot Report*
 
 **🚀 Espacio · Space**
-- [Perseverance Update: The Martian Graffiti Artist](https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/) — *NASA · News Releases*
-- [APOD: 2026 December 18 – Candidate GRB Lens Pair](https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/) — *NASA · News Releases*
-- [A Gold View of the Blue Planet](https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/) — *NASA · News Releases*
+- [APOD: 2026 December 19 – Pinhole Panorama Solargraph](https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/) — *NASA · News Releases*
+- [Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data](https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/) — *NASA · News Releases*
+- [Space Technology Early Stage Innovations Smallsat Technology Partnerships Released](https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/) — *NASA · News Releases*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks](https://arxiv.org/abs/2612.23279) — *Hugging Face Daily Papers*
-- [WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://arxiv.org/abs/2612.29238) — *Hugging Face Daily Papers*
-- [COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks](https://arxiv.org/abs/2612.27404) — *Hugging Face Daily Papers*
+- [ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments](https://arxiv.org/abs/2612.28817) — *Hugging Face Daily Papers*
+- [AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?](https://arxiv.org/abs/2612.29408) — *Hugging Face Daily Papers*
+- [FEAL: The First Exam for Agentic Laboratories](https://arxiv.org/abs/2612.25628) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-18](digests/2026/2026-12-18.md) · [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md) · [2026-12-13](digests/2026/2026-12-13.md) · [2026-12-12](digests/2026/2026-12-12.md) · [2026-12-11](digests/2026/2026-12-11.md) · [2026-12-10](digests/2026/2026-12-10.md) · [2026-12-09](digests/2026/2026-12-09.md) · [2026-12-08](digests/2026/2026-12-08.md)
+**Archivo reciente · Recent archive:** [2026-12-19](digests/2026/2026-12-19.md) · [2026-12-18](digests/2026/2026-12-18.md) · [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md) · [2026-12-13](digests/2026/2026-12-13.md) · [2026-12-12](digests/2026/2026-12-12.md) · [2026-12-11](digests/2026/2026-12-11.md) · [2026-12-10](digests/2026/2026-12-10.md) · [2026-12-09](digests/2026/2026-12-09.md)
 
 <!-- RADAR:END -->
 
