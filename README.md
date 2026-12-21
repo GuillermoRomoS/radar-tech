@@ -21,22 +21,27 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-20](digests/2026/2026-12-20.md)** — 12 elementos/items
+**Última edición · Latest issue: [2026-12-21](digests/2026/2026-12-21.md)** — 18 elementos/items
+
+**🤖 Robótica · Robotics**
+- [Targeted Reinforcement Learning via Agentic Programmatic Exploration](https://arxiv.org/abs/2612.29497) — *arXiv cs.RO (Robotics)*
+- [Hyper-Dynamic Robot Manipulation](https://arxiv.org/abs/2612.29536) — *arXiv cs.RO (Robotics)*
+- [STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models](https://arxiv.org/abs/2612.29539) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [APOD: 2026 December 20 – Solstice: A Year of California Sunsets](https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/) — *NASA · News Releases*
-- [Space Station Festivities](https://www.nasa.gov/image-article/space-station-festivities/) — *NASA · News Releases*
-- [NASA’s Dragonfly Gears Up to Probe Titan, Element by Element](https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/) — *NASA · News Releases*
+- [APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy](https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/) — *NASA · News Releases*
+- [GalaxyFriends: Accelerating the Identification of Rare Objects in Photometric Catalogs with Machine Learning](https://arxiv.org/abs/2612.29503) — *arXiv astro-ph.IM (Instrumentation)*
+- [What Science Owes Itself](https://arxiv.org/abs/2612.29518) — *arXiv astro-ph.IM (Instrumentation)*
 
 **💻 Informática · Computing**
-- [California Compels Big Tech to Label Media to Reveal Deepfakes](https://spectrum.ieee.org/california-deepfake-law) — *IEEE Spectrum · Computing*
+- [The Top 5 Computing Stories of 2026](https://spectrum.ieee.org/top-computing-news-stories-2026) — *IEEE Spectrum · Computing*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching](https://arxiv.org/abs/2612.29130) — *Hugging Face Daily Papers*
-- [Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models](https://arxiv.org/abs/2612.22854) — *Hugging Face Daily Papers*
-- [ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models](https://arxiv.org/abs/2612.21677) — *Hugging Face Daily Papers*
+- [Demystifying Thinking With Images](https://arxiv.org/abs/2612.12272) — *Hugging Face Daily Papers*
+- [Delta3R: Delta Memory for Streaming 3D Reconstruction](https://arxiv.org/abs/2612.31363) — *Hugging Face Daily Papers*
+- [Can Video Generation Models Really Learn to Reason?](https://arxiv.org/abs/2612.19990) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-20](digests/2026/2026-12-20.md) · [2026-12-19](digests/2026/2026-12-19.md) · [2026-12-18](digests/2026/2026-12-18.md) · [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md) · [2026-12-13](digests/2026/2026-12-13.md) · [2026-12-12](digests/2026/2026-12-12.md) · [2026-12-11](digests/2026/2026-12-11.md) · [2026-12-10](digests/2026/2026-12-10.md)
+**Archivo reciente · Recent archive:** [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md) · [2026-12-19](digests/2026/2026-12-19.md) · [2026-12-18](digests/2026/2026-12-18.md) · [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md) · [2026-12-13](digests/2026/2026-12-13.md) · [2026-12-12](digests/2026/2026-12-12.md) · [2026-12-11](digests/2026/2026-12-11.md)
 
 <!-- RADAR:END -->
 
