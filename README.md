@@ -21,27 +21,27 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-21](digests/2026/2026-12-21.md)** — 18 elementos/items
+**Última edición · Latest issue: [2026-12-22](digests/2026/2026-12-22.md)** — 27 elementos/items
 
 **🤖 Robótica · Robotics**
-- [Targeted Reinforcement Learning via Agentic Programmatic Exploration](https://arxiv.org/abs/2612.29497) — *arXiv cs.RO (Robotics)*
-- [Hyper-Dynamic Robot Manipulation](https://arxiv.org/abs/2612.29536) — *arXiv cs.RO (Robotics)*
-- [STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models](https://arxiv.org/abs/2612.29539) — *arXiv cs.RO (Robotics)*
+- [Social Robots and Loneliness: A Meta-Analysis](https://arxiv.org/abs/2612.31372) — *arXiv cs.RO (Robotics)*
+- [AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies](https://arxiv.org/abs/2612.31402) — *arXiv cs.RO (Robotics)*
+- [Speaking To, Around, and About: Public Encounters with LLM-Powered Conversational Robots](https://arxiv.org/abs/2612.31469) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy](https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/) — *NASA · News Releases*
-- [GalaxyFriends: Accelerating the Identification of Rare Objects in Photometric Catalogs with Machine Learning](https://arxiv.org/abs/2612.29503) — *arXiv astro-ph.IM (Instrumentation)*
-- [What Science Owes Itself](https://arxiv.org/abs/2612.29518) — *arXiv astro-ph.IM (Instrumentation)*
+- [APOD: 2026 December 22 – Stars Dance and Sing with Gaia](https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/) — *NASA · News Releases*
+- [Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’](https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/) — *NASA · News Releases*
+- [NASA Awards Contracts to Expand Moon Base Development](https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/) — *NASA · News Releases*
 
 **💻 Informática · Computing**
-- [The Top 5 Computing Stories of 2026](https://spectrum.ieee.org/top-computing-news-stories-2026) — *IEEE Spectrum · Computing*
+- [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/) — *Quanta Magazine · Computer Science*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [Demystifying Thinking With Images](https://arxiv.org/abs/2612.12272) — *Hugging Face Daily Papers*
-- [Delta3R: Delta Memory for Streaming 3D Reconstruction](https://arxiv.org/abs/2612.31363) — *Hugging Face Daily Papers*
-- [Can Video Generation Models Really Learn to Reason?](https://arxiv.org/abs/2612.19990) — *Hugging Face Daily Papers*
+- [Self-Managing Agent Teams Achieve Collective Intelligence](https://arxiv.org/abs/2612.34628) — *Hugging Face Daily Papers*
+- [CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery](https://arxiv.org/abs/2612.18102) — *Hugging Face Daily Papers*
+- [CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation](https://arxiv.org/abs/2612.34071) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md) · [2026-12-19](digests/2026/2026-12-19.md) · [2026-12-18](digests/2026/2026-12-18.md) · [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md) · [2026-12-13](digests/2026/2026-12-13.md) · [2026-12-12](digests/2026/2026-12-12.md) · [2026-12-11](digests/2026/2026-12-11.md)
+**Archivo reciente · Recent archive:** [2026-12-22](digests/2026/2026-12-22.md) · [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md) · [2026-12-19](digests/2026/2026-12-19.md) · [2026-12-18](digests/2026/2026-12-18.md) · [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md) · [2026-12-13](digests/2026/2026-12-13.md) · [2026-12-12](digests/2026/2026-12-12.md)
 
 <!-- RADAR:END -->
 
