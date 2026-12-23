@@ -21,27 +21,29 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-22](digests/2026/2026-12-22.md)** — 27 elementos/items
+**Última edición · Latest issue: [2026-12-23](digests/2026/2026-12-23.md)** — 24 elementos/items
 
 **🤖 Robótica · Robotics**
-- [Social Robots and Loneliness: A Meta-Analysis](https://arxiv.org/abs/2612.31372) — *arXiv cs.RO (Robotics)*
-- [AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies](https://arxiv.org/abs/2612.31402) — *arXiv cs.RO (Robotics)*
-- [Speaking To, Around, and About: Public Encounters with LLM-Powered Conversational Robots](https://arxiv.org/abs/2612.31469) — *arXiv cs.RO (Robotics)*
+- [Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](https://arxiv.org/abs/2612.35592) — *arXiv cs.RO (Robotics)*
+- [Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution](https://arxiv.org/abs/2612.35640) — *arXiv cs.RO (Robotics)*
+- [Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification](https://arxiv.org/abs/2612.35689) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [APOD: 2026 December 22 – Stars Dance and Sing with Gaia](https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/) — *NASA · News Releases*
-- [Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’](https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/) — *NASA · News Releases*
-- [NASA Awards Contracts to Expand Moon Base Development](https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/) — *NASA · News Releases*
+- [APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7](https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/) — *NASA · News Releases*
+- [NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/) — *NASA · News Releases*
+- [NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module](https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/) — *NASA · News Releases*
 
 **💻 Informática · Computing**
-- [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/) — *Quanta Magazine · Computer Science*
+- [Can Microfluidics Solve the Biggest Data Center Cooling Challenges?](https://spectrum.ieee.org/ai-data-center-microfluidics-cooling) — *IEEE Spectrum · Computing*
+- [AI’s Next New Thing Could Be an Old Idea](https://spectrum.ieee.org/recurrent-neural-network) — *IEEE Spectrum · Computing*
+- [India’s Voter Roll Digitization Tests the Limits of Trust in Tech](https://spectrum.ieee.org/india-sir-voter-rolls-algorithms) — *IEEE Spectrum · Computing*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [Self-Managing Agent Teams Achieve Collective Intelligence](https://arxiv.org/abs/2612.34628) — *Hugging Face Daily Papers*
-- [CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery](https://arxiv.org/abs/2612.18102) — *Hugging Face Daily Papers*
-- [CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation](https://arxiv.org/abs/2612.34071) — *Hugging Face Daily Papers*
+- [WorkX: A Privacy-first and Cost-efficient AI Assistant](https://arxiv.org/abs/2612.36899) — *Hugging Face Daily Papers*
+- [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593) — *Hugging Face Daily Papers*
+- [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://arxiv.org/abs/2612.35514) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-22](digests/2026/2026-12-22.md) · [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md) · [2026-12-19](digests/2026/2026-12-19.md) · [2026-12-18](digests/2026/2026-12-18.md) · [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md) · [2026-12-13](digests/2026/2026-12-13.md) · [2026-12-12](digests/2026/2026-12-12.md)
+**Archivo reciente · Recent archive:** [2026-12-23](digests/2026/2026-12-23.md) · [2026-12-22](digests/2026/2026-12-22.md) · [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md) · [2026-12-19](digests/2026/2026-12-19.md) · [2026-12-18](digests/2026/2026-12-18.md) · [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md) · [2026-12-13](digests/2026/2026-12-13.md)
 
 <!-- RADAR:END -->
 
