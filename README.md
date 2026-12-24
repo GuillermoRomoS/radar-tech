@@ -21,29 +21,24 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-23](digests/2026/2026-12-23.md)** — 24 elementos/items
+**Última edición · Latest issue: [2026-12-24](digests/2026/2026-12-24.md)** — 25 elementos/items
 
 **🤖 Robótica · Robotics**
-- [Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](https://arxiv.org/abs/2612.35592) — *arXiv cs.RO (Robotics)*
-- [Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution](https://arxiv.org/abs/2612.35640) — *arXiv cs.RO (Robotics)*
-- [Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification](https://arxiv.org/abs/2612.35689) — *arXiv cs.RO (Robotics)*
+- [NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation](https://arxiv.org/abs/2612.37792) — *arXiv cs.RO (Robotics)*
+- [Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making](https://arxiv.org/abs/2612.37891) — *arXiv cs.RO (Robotics)*
+- [Spectral Latent World Models for Cadence-Flexible Planning](https://arxiv.org/abs/2612.37900) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7](https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/) — *NASA · News Releases*
-- [NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/) — *NASA · News Releases*
-- [NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module](https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/) — *NASA · News Releases*
-
-**💻 Informática · Computing**
-- [Can Microfluidics Solve the Biggest Data Center Cooling Challenges?](https://spectrum.ieee.org/ai-data-center-microfluidics-cooling) — *IEEE Spectrum · Computing*
-- [AI’s Next New Thing Could Be an Old Idea](https://spectrum.ieee.org/recurrent-neural-network) — *IEEE Spectrum · Computing*
-- [India’s Voter Roll Digitization Tests the Limits of Trust in Tech](https://spectrum.ieee.org/india-sir-voter-rolls-algorithms) — *IEEE Spectrum · Computing*
+- [NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere](https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/) — *NASA · News Releases*
+- [APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays](https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/) — *NASA · News Releases*
+- [Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars](https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/) — *NASA · News Releases*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [WorkX: A Privacy-first and Cost-efficient AI Assistant](https://arxiv.org/abs/2612.36899) — *Hugging Face Daily Papers*
-- [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593) — *Hugging Face Daily Papers*
-- [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://arxiv.org/abs/2612.35514) — *Hugging Face Daily Papers*
+- [Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents](https://arxiv.org/abs/2612.37536) — *Hugging Face Daily Papers*
+- [Parallelizing Flows for One-Pass Action Generation](https://arxiv.org/abs/2612.37079) — *Hugging Face Daily Papers*
+- [Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning](https://arxiv.org/abs/2612.32044) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-23](digests/2026/2026-12-23.md) · [2026-12-22](digests/2026/2026-12-22.md) · [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md) · [2026-12-19](digests/2026/2026-12-19.md) · [2026-12-18](digests/2026/2026-12-18.md) · [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md) · [2026-12-13](digests/2026/2026-12-13.md)
+**Archivo reciente · Recent archive:** [2026-12-24](digests/2026/2026-12-24.md) · [2026-12-23](digests/2026/2026-12-23.md) · [2026-12-22](digests/2026/2026-12-22.md) · [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md) · [2026-12-19](digests/2026/2026-12-19.md) · [2026-12-18](digests/2026/2026-12-18.md) · [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md)
 
 <!-- RADAR:END -->
 
