@@ -21,24 +21,24 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-24](digests/2026/2026-12-24.md)** — 25 elementos/items
+**Última edición · Latest issue: [2026-12-25](digests/2026/2026-12-25.md)** — 19 elementos/items
 
 **🤖 Robótica · Robotics**
-- [NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation](https://arxiv.org/abs/2612.37792) — *arXiv cs.RO (Robotics)*
-- [Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making](https://arxiv.org/abs/2612.37891) — *arXiv cs.RO (Robotics)*
-- [Spectral Latent World Models for Cadence-Flexible Planning](https://arxiv.org/abs/2612.37900) — *arXiv cs.RO (Robotics)*
+- [SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller](https://arxiv.org/abs/2612.39819) — *arXiv cs.RO (Robotics)*
+- [Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training](https://arxiv.org/abs/2612.39849) — *arXiv cs.RO (Robotics)*
+- [Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft](https://arxiv.org/abs/2612.39850) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere](https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/) — *NASA · News Releases*
-- [APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays](https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/) — *NASA · News Releases*
-- [Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars](https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/) — *NASA · News Releases*
+- [APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel](https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/) — *NASA · News Releases*
+- [Christmas in Low Earth Orbit](https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/) — *NASA · News Releases*
+- [Doing More for Less in Space](https://arxiv.org/abs/2612.40021) — *arXiv astro-ph.IM (Instrumentation)*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents](https://arxiv.org/abs/2612.37536) — *Hugging Face Daily Papers*
-- [Parallelizing Flows for One-Pass Action Generation](https://arxiv.org/abs/2612.37079) — *Hugging Face Daily Papers*
-- [Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning](https://arxiv.org/abs/2612.32044) — *Hugging Face Daily Papers*
+- [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/abs/2612.31967) — *Hugging Face Daily Papers*
+- [ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM](https://arxiv.org/abs/2612.32186) — *Hugging Face Daily Papers*
+- [Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate](https://arxiv.org/abs/2612.39353) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-24](digests/2026/2026-12-24.md) · [2026-12-23](digests/2026/2026-12-23.md) · [2026-12-22](digests/2026/2026-12-22.md) · [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md) · [2026-12-19](digests/2026/2026-12-19.md) · [2026-12-18](digests/2026/2026-12-18.md) · [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md) · [2026-12-14](digests/2026/2026-12-14.md)
+**Archivo reciente · Recent archive:** [2026-12-25](digests/2026/2026-12-25.md) · [2026-12-24](digests/2026/2026-12-24.md) · [2026-12-23](digests/2026/2026-12-23.md) · [2026-12-22](digests/2026/2026-12-22.md) · [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md) · [2026-12-19](digests/2026/2026-12-19.md) · [2026-12-18](digests/2026/2026-12-18.md) · [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md)
 
 <!-- RADAR:END -->
 
