@@ -21,24 +21,20 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-25](digests/2026/2026-12-25.md)** — 19 elementos/items
+**Última edición · Latest issue: [2026-12-26](digests/2026/2026-12-26.md)** — 8 elementos/items
 
 **🤖 Robótica · Robotics**
-- [SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller](https://arxiv.org/abs/2612.39819) — *arXiv cs.RO (Robotics)*
-- [Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training](https://arxiv.org/abs/2612.39849) — *arXiv cs.RO (Robotics)*
-- [Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft](https://arxiv.org/abs/2612.39850) — *arXiv cs.RO (Robotics)*
+- [Video Friday: Happy Robot Holidays 2026!](https://spectrum.ieee.org/video-friday-christmas-robot-2026) — *IEEE Spectrum · Robotics*
 
 **🚀 Espacio · Space**
-- [APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel](https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/) — *NASA · News Releases*
-- [Christmas in Low Earth Orbit](https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/) — *NASA · News Releases*
-- [Doing More for Less in Space](https://arxiv.org/abs/2612.40021) — *arXiv astro-ph.IM (Instrumentation)*
+- [APOD: 2026 December 26 – Starry Night by Jean-François Millet](https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/) — *NASA · News Releases*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/abs/2612.31967) — *Hugging Face Daily Papers*
-- [ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM](https://arxiv.org/abs/2612.32186) — *Hugging Face Daily Papers*
-- [Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate](https://arxiv.org/abs/2612.39353) — *Hugging Face Daily Papers*
+- [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450) — *Hugging Face Daily Papers*
+- [Omni-Agent: Harnessing Agents for Any Modality](https://arxiv.org/abs/2612.35524) — *Hugging Face Daily Papers*
+- [LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](https://arxiv.org/abs/2612.38897) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-25](digests/2026/2026-12-25.md) · [2026-12-24](digests/2026/2026-12-24.md) · [2026-12-23](digests/2026/2026-12-23.md) · [2026-12-22](digests/2026/2026-12-22.md) · [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md) · [2026-12-19](digests/2026/2026-12-19.md) · [2026-12-18](digests/2026/2026-12-18.md) · [2026-12-17](digests/2026/2026-12-17.md) · [2026-12-16](digests/2026/2026-12-16.md)
+**Archivo reciente · Recent archive:** [2026-12-26](digests/2026/2026-12-26.md) · [2026-12-25](digests/2026/2026-12-25.md) · [2026-12-24](digests/2026/2026-12-24.md) · [2026-12-23](digests/2026/2026-12-23.md) · [2026-12-22](digests/2026/2026-12-22.md) · [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md) · [2026-12-19](digests/2026/2026-12-19.md) · [2026-12-18](digests/2026/2026-12-18.md) · [2026-12-17](digests/2026/2026-12-17.md)
 
 <!-- RADAR:END -->
 
