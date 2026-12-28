@@ -21,18 +21,19 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-27](digests/2026/2026-12-27.md)** — 9 elementos/items
+**Última edición · Latest issue: [2026-12-28](digests/2026/2026-12-28.md)** — 10 elementos/items
 
 **🚀 Espacio · Space**
-- [APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall](https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/) — *NASA · News Releases*
-- [The Top 5 Space Stories of 2026](https://spectrum.ieee.org/top-space-news-2026) — *IEEE Spectrum · Aerospace*
+- [APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba](https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/) — *NASA · News Releases*
+- [Counting Down to 2027: Four](https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/) — *NASA · News Releases*
+- [Six radar satellites join Italy’s IRIDE](https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride) — *ESA · Top News*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [Polyphase Looped Language Models](https://arxiv.org/abs/2612.39608) — *Hugging Face Daily Papers*
-- [Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?](https://arxiv.org/abs/2612.41441) — *Hugging Face Daily Papers*
-- [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454) — *Hugging Face Daily Papers*
+- [One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://arxiv.org/abs/2612.41456) — *Hugging Face Daily Papers*
+- [Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule](https://arxiv.org/abs/2612.34357) — *Hugging Face Daily Papers*
+- [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://arxiv.org/abs/2612.37610) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-27](digests/2026/2026-12-27.md) · [2026-12-26](digests/2026/2026-12-26.md) · [2026-12-25](digests/2026/2026-12-25.md) · [2026-12-24](digests/2026/2026-12-24.md) · [2026-12-23](digests/2026/2026-12-23.md) · [2026-12-22](digests/2026/2026-12-22.md) · [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md) · [2026-12-19](digests/2026/2026-12-19.md) · [2026-12-18](digests/2026/2026-12-18.md)
+**Archivo reciente · Recent archive:** [2026-12-28](digests/2026/2026-12-28.md) · [2026-12-27](digests/2026/2026-12-27.md) · [2026-12-26](digests/2026/2026-12-26.md) · [2026-12-25](digests/2026/2026-12-25.md) · [2026-12-24](digests/2026/2026-12-24.md) · [2026-12-23](digests/2026/2026-12-23.md) · [2026-12-22](digests/2026/2026-12-22.md) · [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md) · [2026-12-19](digests/2026/2026-12-19.md)
 
 <!-- RADAR:END -->
 
