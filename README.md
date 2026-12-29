@@ -21,19 +21,27 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-28](digests/2026/2026-12-28.md)** — 10 elementos/items
+**Última edición · Latest issue: [2026-12-29](digests/2026/2026-12-29.md)** — 23 elementos/items
+
+**🤖 Robótica · Robotics**
+- [Trust Rules as Explicit MPC: Three Thresholds Match Receding-Horizon Control of Drone Search Fleets](https://arxiv.org/abs/2612.41474) — *arXiv cs.RO (Robotics)*
+- [LyapEvolve: Recursive LLM Self-Improvement via Feedback Prompting for Lyapunov-Based Control Synthesis](https://arxiv.org/abs/2612.41600) — *arXiv cs.RO (Robotics)*
+- [Nonlinear Periodic Dynamics of Magnetic Soft Robotic Structures via Discrete Differential Geometry and Harmonic Balance Method](https://arxiv.org/abs/2612.41612) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba](https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/) — *NASA · News Releases*
-- [Counting Down to 2027: Four](https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/) — *NASA · News Releases*
-- [Six radar satellites join Italy’s IRIDE](https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride) — *ESA · Top News*
+- [APOD: 2026 December 29 – The Rings and Moons of Uranus](https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/) — *NASA · News Releases*
+- [Counting Down to 2027: Three](https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/) — *NASA · News Releases*
+- [NASA, Artemis Accords Partners Build Momentum for Lunar Exploration](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/) — *NASA · News Releases*
+
+**💻 Informática · Computing**
+- [Brain-Like Computing Is Coming to Consumers in 2027](https://spectrum.ieee.org/neuromorphic-gadgets) — *IEEE Spectrum · Computing*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction](https://arxiv.org/abs/2612.41456) — *Hugging Face Daily Papers*
-- [Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule](https://arxiv.org/abs/2612.34357) — *Hugging Face Daily Papers*
-- [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://arxiv.org/abs/2612.37610) — *Hugging Face Daily Papers*
+- [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721) — *Hugging Face Daily Papers*
+- [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](https://arxiv.org/abs/2612.45387) — *Hugging Face Daily Papers*
+- [TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](https://arxiv.org/abs/2612.42213) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-28](digests/2026/2026-12-28.md) · [2026-12-27](digests/2026/2026-12-27.md) · [2026-12-26](digests/2026/2026-12-26.md) · [2026-12-25](digests/2026/2026-12-25.md) · [2026-12-24](digests/2026/2026-12-24.md) · [2026-12-23](digests/2026/2026-12-23.md) · [2026-12-22](digests/2026/2026-12-22.md) · [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md) · [2026-12-19](digests/2026/2026-12-19.md)
+**Archivo reciente · Recent archive:** [2026-12-29](digests/2026/2026-12-29.md) · [2026-12-28](digests/2026/2026-12-28.md) · [2026-12-27](digests/2026/2026-12-27.md) · [2026-12-26](digests/2026/2026-12-26.md) · [2026-12-25](digests/2026/2026-12-25.md) · [2026-12-24](digests/2026/2026-12-24.md) · [2026-12-23](digests/2026/2026-12-23.md) · [2026-12-22](digests/2026/2026-12-22.md) · [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md)
 
 <!-- RADAR:END -->
 
