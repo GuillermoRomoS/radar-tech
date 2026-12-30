@@ -21,27 +21,24 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-29](digests/2026/2026-12-29.md)** — 23 elementos/items
+**Última edición · Latest issue: [2026-12-30](digests/2026/2026-12-30.md)** — 22 elementos/items
 
 **🤖 Robótica · Robotics**
-- [Trust Rules as Explicit MPC: Three Thresholds Match Receding-Horizon Control of Drone Search Fleets](https://arxiv.org/abs/2612.41474) — *arXiv cs.RO (Robotics)*
-- [LyapEvolve: Recursive LLM Self-Improvement via Feedback Prompting for Lyapunov-Based Control Synthesis](https://arxiv.org/abs/2612.41600) — *arXiv cs.RO (Robotics)*
-- [Nonlinear Periodic Dynamics of Magnetic Soft Robotic Structures via Discrete Differential Geometry and Harmonic Balance Method](https://arxiv.org/abs/2612.41612) — *arXiv cs.RO (Robotics)*
+- [Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin](https://arxiv.org/abs/2612.45470) — *arXiv cs.RO (Robotics)*
+- [An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study](https://arxiv.org/abs/2612.45486) — *arXiv cs.RO (Robotics)*
+- [Co-Regulated Hierarchical Reinforcement Learning for Uncrewed Aircraft System Swarms](https://arxiv.org/abs/2612.45502) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [APOD: 2026 December 29 – The Rings and Moons of Uranus](https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/) — *NASA · News Releases*
-- [Counting Down to 2027: Three](https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/) — *NASA · News Releases*
-- [NASA, Artemis Accords Partners Build Momentum for Lunar Exploration](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/) — *NASA · News Releases*
-
-**💻 Informática · Computing**
-- [Brain-Like Computing Is Coming to Consumers in 2027](https://spectrum.ieee.org/neuromorphic-gadgets) — *IEEE Spectrum · Computing*
+- [APOD: 2026 December 30 – Geminids Above the Road to a New Year](https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/) — *NASA · News Releases*
+- [Counting Down to 2027: Two](https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/) — *NASA · News Releases*
+- [NASA Awards Program Analysis, Support Services Contract](https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/) — *NASA · News Releases*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721) — *Hugging Face Daily Papers*
-- [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](https://arxiv.org/abs/2612.45387) — *Hugging Face Daily Papers*
-- [TerraWeld: Persistent 3D Worlds from Imperfect Generated Views](https://arxiv.org/abs/2612.42213) — *Hugging Face Daily Papers*
+- [When Agents Can Rewrite Model Weights](https://arxiv.org/abs/2612.44245) — *Hugging Face Daily Papers*
+- [GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction](https://arxiv.org/abs/2612.45408) — *Hugging Face Daily Papers*
+- [YiMu: Direct Your Avatar in Real Time with Versatile Control](https://arxiv.org/abs/2612.45409) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-29](digests/2026/2026-12-29.md) · [2026-12-28](digests/2026/2026-12-28.md) · [2026-12-27](digests/2026/2026-12-27.md) · [2026-12-26](digests/2026/2026-12-26.md) · [2026-12-25](digests/2026/2026-12-25.md) · [2026-12-24](digests/2026/2026-12-24.md) · [2026-12-23](digests/2026/2026-12-23.md) · [2026-12-22](digests/2026/2026-12-22.md) · [2026-12-21](digests/2026/2026-12-21.md) · [2026-12-20](digests/2026/2026-12-20.md)
+**Archivo reciente · Recent archive:** [2026-12-30](digests/2026/2026-12-30.md) · [2026-12-29](digests/2026/2026-12-29.md) · [2026-12-28](digests/2026/2026-12-28.md) · [2026-12-27](digests/2026/2026-12-27.md) · [2026-12-26](digests/2026/2026-12-26.md) · [2026-12-25](digests/2026/2026-12-25.md) · [2026-12-24](digests/2026/2026-12-24.md) · [2026-12-23](digests/2026/2026-12-23.md) · [2026-12-22](digests/2026/2026-12-22.md) · [2026-12-21](digests/2026/2026-12-21.md)
 
 <!-- RADAR:END -->
 
