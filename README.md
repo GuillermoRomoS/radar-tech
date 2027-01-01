@@ -21,27 +21,24 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2026-12-31](digests/2026/2026-12-31.md)** — 23 elementos/items
+**Última edición · Latest issue: [2027-01-01](digests/2027/2027-01-01.md)** — 24 elementos/items
 
 **🤖 Robótica · Robotics**
-- [What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation](https://arxiv.org/abs/2612.47340) — *arXiv cs.RO (Robotics)*
-- [Topological Root Isolation on Spherical Polygons for Exact Circular, Elliptical, and Oblique Cylinder Reconstruction](https://arxiv.org/abs/2612.47388) — *arXiv cs.RO (Robotics)*
-- [Pain as a Common Interface Between Failure Models and Robot Policies](https://arxiv.org/abs/2612.47391) — *arXiv cs.RO (Robotics)*
+- [Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent](https://arxiv.org/abs/2612.49170) — *arXiv cs.RO (Robotics)*
+- [PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation](https://arxiv.org/abs/2612.49205) — *arXiv cs.RO (Robotics)*
+- [Ora: Real-Time, Long-Context Robot Intelligence](https://arxiv.org/abs/2612.49210) — *arXiv cs.RO (Robotics)*
 
 **🚀 Espacio · Space**
-- [APOD: 2026 December 31 – A Year of Launches](https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/) — *NASA · News Releases*
-- [Counting Down to 2027: One](https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/) — *NASA · News Releases*
-- [2026 NASA Engineering & Safety Center Honor Awards](https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/) — *NASA · News Releases*
-
-**💻 Informática · Computing**
-- [Top Tech 2027](https://spectrum.ieee.org/special-reports/top-tech-2027/) — *IEEE Spectrum · Computing*
+- [APOD – 2027 January 1: An Atlas of the Southern Summer Sky](https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/) — *NASA · News Releases*
+- [2027 and Still Counting](https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/) — *NASA · News Releases*
+- [NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act](https://www.nasa.gov/news-release/nasa/) — *NASA · News Releases*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations](https://arxiv.org/abs/2612.47164) — *Hugging Face Daily Papers*
-- [Omni Agents' Last Exam](https://arxiv.org/abs/2612.48994) — *Hugging Face Daily Papers*
-- [Reelvolve: Recursively Self-Evolving Code-Video Agents](https://arxiv.org/abs/2612.45391) — *Hugging Face Daily Papers*
+- [Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use](https://arxiv.org/abs/2612.48633) — *Hugging Face Daily Papers*
+- [R-DiT: Recursive Diffusion Transformers](https://arxiv.org/abs/2612.48479) — *Hugging Face Daily Papers*
+- [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](https://arxiv.org/abs/2612.51192) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2026-12-31](digests/2026/2026-12-31.md) · [2026-12-30](digests/2026/2026-12-30.md) · [2026-12-29](digests/2026/2026-12-29.md) · [2026-12-28](digests/2026/2026-12-28.md) · [2026-12-27](digests/2026/2026-12-27.md) · [2026-12-26](digests/2026/2026-12-26.md) · [2026-12-25](digests/2026/2026-12-25.md) · [2026-12-24](digests/2026/2026-12-24.md) · [2026-12-23](digests/2026/2026-12-23.md) · [2026-12-22](digests/2026/2026-12-22.md)
+**Archivo reciente · Recent archive:** [2027-01-01](digests/2027/2027-01-01.md) · [2026-12-31](digests/2026/2026-12-31.md) · [2026-12-30](digests/2026/2026-12-30.md) · [2026-12-29](digests/2026/2026-12-29.md) · [2026-12-28](digests/2026/2026-12-28.md) · [2026-12-27](digests/2026/2026-12-27.md) · [2026-12-26](digests/2026/2026-12-26.md) · [2026-12-25](digests/2026/2026-12-25.md) · [2026-12-24](digests/2026/2026-12-24.md) · [2026-12-23](digests/2026/2026-12-23.md)
 
 <!-- RADAR:END -->
 
