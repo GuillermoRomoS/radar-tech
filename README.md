@@ -21,24 +21,17 @@
 
 <!-- RADAR:START -->
 
-**Última edición · Latest issue: [2027-01-01](digests/2027/2027-01-01.md)** — 24 elementos/items
-
-**🤖 Robótica · Robotics**
-- [Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent](https://arxiv.org/abs/2612.49170) — *arXiv cs.RO (Robotics)*
-- [PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation](https://arxiv.org/abs/2612.49205) — *arXiv cs.RO (Robotics)*
-- [Ora: Real-Time, Long-Context Robot Intelligence](https://arxiv.org/abs/2612.49210) — *arXiv cs.RO (Robotics)*
+**Última edición · Latest issue: [2027-01-02](digests/2027/2027-01-02.md)** — 7 elementos/items
 
 **🚀 Espacio · Space**
-- [APOD – 2027 January 1: An Atlas of the Southern Summer Sky](https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/) — *NASA · News Releases*
-- [2027 and Still Counting](https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/) — *NASA · News Releases*
-- [NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act](https://www.nasa.gov/news-release/nasa/) — *NASA · News Releases*
+- [APOD: 2027 January 2 – Galaxies in Space](https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/) — *NASA · News Releases*
 
 **🧠 Inteligencia artificial · Artificial intelligence**
-- [Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use](https://arxiv.org/abs/2612.48633) — *Hugging Face Daily Papers*
-- [R-DiT: Recursive Diffusion Transformers](https://arxiv.org/abs/2612.48479) — *Hugging Face Daily Papers*
-- [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models](https://arxiv.org/abs/2612.51192) — *Hugging Face Daily Papers*
+- [MetaEnv: Learning to Build an Agent-Native World](https://arxiv.org/abs/2612.39189) — *Hugging Face Daily Papers*
+- [ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction](https://arxiv.org/abs/2612.48539) — *Hugging Face Daily Papers*
+- [ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design](https://arxiv.org/abs/2612.49973) — *Hugging Face Daily Papers*
 
-**Archivo reciente · Recent archive:** [2027-01-01](digests/2027/2027-01-01.md) · [2026-12-31](digests/2026/2026-12-31.md) · [2026-12-30](digests/2026/2026-12-30.md) · [2026-12-29](digests/2026/2026-12-29.md) · [2026-12-28](digests/2026/2026-12-28.md) · [2026-12-27](digests/2026/2026-12-27.md) · [2026-12-26](digests/2026/2026-12-26.md) · [2026-12-25](digests/2026/2026-12-25.md) · [2026-12-24](digests/2026/2026-12-24.md) · [2026-12-23](digests/2026/2026-12-23.md)
+**Archivo reciente · Recent archive:** [2027-01-02](digests/2027/2027-01-02.md) · [2027-01-01](digests/2027/2027-01-01.md) · [2026-12-31](digests/2026/2026-12-31.md) · [2026-12-30](digests/2026/2026-12-30.md) · [2026-12-29](digests/2026/2026-12-29.md) · [2026-12-28](digests/2026/2026-12-28.md) · [2026-12-27](digests/2026/2026-12-27.md) · [2026-12-26](digests/2026/2026-12-26.md) · [2026-12-25](digests/2026/2026-12-25.md) · [2026-12-24](digests/2026/2026-12-24.md)
 
 <!-- RADAR:END -->
 
